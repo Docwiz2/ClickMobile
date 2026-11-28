@@ -1,7 +1,9 @@
-# Project state — 0.1.0
-First functional vertical slice, not a finished iOS replica.
-- Implemented: phone/tablet layouts, home, live clock, basic rotation, lock screen, dark/light, two original wallpapers, local device state, battery lab, simplified Control Center, Settings search/navigation, Wi-Fi/DNS presets, Bluetooth pairing, cellular presets (phone), hotspot toggle, IKEv2 profile, fictional account and Exchange setup, basic mail/sent, messaging, virtual Safari, FaceTime call controls, camera metadata and Photos, Notes, sample Clock/Calendar/Files/Wallet, virtual App Store with Outlook/Teams/Company Portal entry, five assessed tickets.
-- Partial: networking presets (no DHCP packet or manual IP editor), no temporary Control Center disconnect semantics, no real photos/video, no real iPad multitasking, no full native app feature sets, no MDM enrollment, no real account or service integration. Several sample screens explicitly label their limits.
-- Validation: engine assertions executed during authoring; browser, physical-device, accessibility, offline, security and performance verification still outstanding. No pixel matching claim. No exact OS point release claim.
-- Next: M00 reference-backed menu inventory, independent per-model profiles, automated browser tests, fix incomplete control consequences and improve visual fidelity. Then deepen network and Microsoft 365 labs.
-- Deployment: source is static. Open index.html from a static host. GitHub Pages must be enabled by repository owner. ChatGPT Sites import/publish is a separate step and not verified.
+# Project state — 0.2.0
+Second development slice, not a complete iOS/iPadOS replica.
+- Network: editable IPv4 address/subnet/gateway, DNS and manual proxy; DHCP renewal and fault, captive portal, secure network training join, cellular fallback, eSIM toggle, separate radio disconnect, network reset preserving modeled managed VPN.
+- VPN: editable server/remote ID/auth type; certificate failure, dependent disconnect.
+- Enterprise: fictional sign-in/MFA, profile download/install, registration, compliance, access gate, simplified app protection, retirement, admin lab, Authenticator, OneDrive.
+- Wallet fictional card and iPhone merchant payment, Contacts, Reminders, Calendar entry, basic calculator, Safari history, AirPods preferences, brightness effect and 24-hour time.
+- 12 assessed tickets. 54 engine assertions passed in authoring environment. Reproducible test included.
+- Existing core 0.1.0 features retained. No exact OS point-version claim. No physical or browser verification yet; no pixel matching. Proxy PAC, per-SSID settings, complete roaming, actual accessory DSP, full MDM admin portals, iPad multitasking, gesture navigation, visual accuracy and other stock apps remain incomplete. Four new settings categories explicitly planned. Camera still scene/metadata only. Training enrollment/policy UI representative, not exact. Retirement revokes access/removes Exchange account; full selective data wipe not implemented. Full security review, schema validation, CI and hosting remain unverified.
+- Next: browser smoke test, model inventory, gestures/iPad windows, visual icon improvements, app settings, network policy fidelity.

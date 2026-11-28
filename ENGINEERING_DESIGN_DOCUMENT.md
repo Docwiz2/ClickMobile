@@ -1,4 +1,4 @@
-# ClickMobile Engineering Design Document — 0.1.0
+# ClickMobile Engineering Design Document — 0.2.0
 Date: 2026-11-28. Owner: Docwiz2. Status: foundation, not full release.
 
 ## Mission and scope
@@ -24,3 +24,6 @@ Apple deployment https://support.apple.com/guide/deployment/welcome/web
 Microsoft Intune https://learn.microsoft.com/en-us/intune/
 OWASP https://cheatsheetseries.owasp.org/cheatsheets/DOM_based_XSS_Prevention_Cheat_Sheet.html
 Reference inventory and device screenshot capture are outstanding.
+
+## 0.2.0 implementation decisions
+Deterministic network routing, Wi-Fi precedence with cellular fallback when disconnected. App-based personal enrollment is one scenario, not universal. No real accounts or radio access. Full visual and browser testing mandatory.

@@ -1,0 +1,51 @@
+{
+  "version": "0.2.0",
+  "scope": "partial",
+  "entries": [
+    {
+      "path": "Settings > Wi-Fi > Network Details > Configure IP",
+      "status": "functional training model"
+    },
+    {
+      "path": "Settings > Wi-Fi > Network Details > Configure DNS",
+      "status": "functional training model"
+    },
+    {
+      "path": "Settings > Wi-Fi > Network Details > Configure Proxy",
+      "status": "manual only"
+    },
+    {
+      "path": "Control Center > Wi-Fi/Bluetooth",
+      "status": "temporary disconnect; reconnect triggers partial"
+    },
+    {
+      "path": "General > Transfer or Reset > Reset Network Settings",
+      "status": "functional subset"
+    },
+    {
+      "path": "General > VPN & Device Management",
+      "status": "representative IKEv2 and profile management"
+    },
+    {
+      "path": "Company Portal > Enrollment",
+      "status": "representative app-based scenario"
+    },
+    {
+      "path": "Accessibility",
+      "status": "planned"
+    },
+    {
+      "path": "Home Screen & App Library",
+      "status": "planned"
+    },
+    {
+      "path": "Screen Time",
+      "status": "planned"
+    },
+    {
+      "path": "Sounds & Haptics",
+      "status": "planned"
+    }
+  ],
+  "reference": "RESEARCH_SOURCES.md"
+}
