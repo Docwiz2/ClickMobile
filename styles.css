@@ -116,3 +116,16 @@ body{min-width:0;overflow-wrap:anywhere}
 .settingsCategories [data-category="Privacy & Security"]>span:first-child::before{content:"✋";background:#2784ea}
 .settingsCategories [data-category="Wallet & Apple Pay"]>span:first-child::before{content:"▤";background:#34363a}
 .settingsCategories [data-category="Apps"]>span:first-child::before{content:"▦";background:#3585dd}
+
+/* Compact virtual landscape screens must reserve space for persistent dock and page navigation. */
+@media(max-width:520px){
+.device.landscape .status,.tvMode .device.landscape .status{height:30px;padding-inline:8px;font-size:11px}
+.device.landscape .home,.tvMode .device.landscape .home{padding:4px 6px 13px;gap:2px}
+.device.landscape .homePageControls,.tvMode .device.landscape .homePageControls{margin:1px 0;gap:3px}
+.device.landscape .homePageControls .homeSearch,.tvMode .device.landscape .homePageControls .homeSearch{font-size:9px;padding:2px 5px;min-height:24px}
+.device.landscape .homeArrow,.tvMode .device.landscape .homeArrow{padding:0 5px;min-width:22px}
+.device.landscape .home>.dock,.tvMode .device.landscape .home>.dock{padding:4px;gap:3px;border-radius:17px}
+.device.landscape .home>.dock .appicon,.tvMode .device.landscape .home>.dock .appicon{width:min(100%,30px);border-radius:8px}
+.device.landscape .home>.dock .appbutton,.tvMode .device.landscape .home>.dock .appbutton{font-size:9px;gap:2px}
+.device.landscape .homePageBody .appicon,.tvMode .device.landscape .homePageBody .appicon{width:min(100%,39px)}
+}
