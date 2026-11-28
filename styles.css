@@ -129,3 +129,14 @@ body{min-width:0;overflow-wrap:anywhere}
 .device.landscape .home>.dock .appbutton,.tvMode .device.landscape .home>.dock .appbutton{font-size:9px;gap:2px}
 .device.landscape .homePageBody .appicon,.tvMode .device.landscape .homePageBody .appicon{width:min(100%,39px)}
 }
+
+/* Host mode and model changes settle geometry immediately rather than animating layout. */
+.device,.device.tablet,.device.landscape{transition:none}
+@supports(width:1cqi){
+.screen{container-type:inline-size}
+.tvMode .device .appicon{width:min(100%,clamp(30px,11cqi,110px))}
+.tvMode .device .home>.dock .appicon{width:min(100%,clamp(28px,10cqi,86px))}
+.tvMode .device .appbutton{font-size:clamp(9px,2.6cqi,19px)}
+.tvMode .device .homePageControls .homeSearch{font-size:clamp(9px,2.3cqi,15px)}
+}
+@media(min-width:901px){.tvMode .device.landscape .home>.dock .appicon{width:min(100%,clamp(28px,4.5vw,64px))}}
