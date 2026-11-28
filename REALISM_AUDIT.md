@@ -1,4 +1,4 @@
-# Realism and completeness audit — 0.4.1
+# Realism and completeness audit — 0.5.0
 Status values: implemented subset, representative, planned, reference needed. No entry is pixel-verified. No full completion claim.
 | Priority | Requirement | Evidence / remaining gap |
 |---|---|---|
@@ -24,3 +24,6 @@ Status values: implemented subset, representative, planned, reference needed. No
 Never advertise complete or indistinguishable until independent reference inventory is exhausted, all supported controls have effect tests, actual browser screenshots are compared with authorized physical captures, touch and keyboard tested, all critical failures resolved, and limitations communicated. Future Apple versions require separate version profile.
 
 Corrective pass: Smart Home, clock and admin lock access improved; full reference and browser validation still pending.
+
+## 0.5.0 progress
+Per-SSID settings, supervised-only Lost Mode, separate CA modes, license/policy/VPN gate, ADE and selective wipe subsets, share sheet, virtual clipboard, partial storage sanitization, camera permission and contrast subsets added. No release gate closed solely by these implementations. Still outstanding: pixel/physical checks, full menu coverage, native app completeness, enterprise UI and data provenance, EAP/IPv6, lifecycle, external displays, keyboard/gesture fidelity and hardware tests.

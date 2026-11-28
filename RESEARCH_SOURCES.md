@@ -42,3 +42,11 @@
 - https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Content-Security-Policy/media-src
 - https://docs.github.com/en/actions/reference/security/secure-use
 - https://github.com/actions/upload-artifact/commit/bbbca2ddaa5d8feaa63e36b76fdaad77386f024f
+
+## 0.5.0 references
+- https://support.apple.com/guide/deployment/enrollment-methods-for-apple-devices-dep08f54fcf6/web
+- https://support.apple.com/guide/deployment/intro-to-device-management-depc0aadd3fe/web
+- https://support.apple.com/guide/iphone/iphw5gjwl8k2/27/ios/27
+- https://learn.microsoft.com/en-us/intune/app-management/protection/ref-settings-ios
+- https://learn.microsoft.com/en-us/intune/device-enrollment/apple/guide-ios-ipados
+- https://cheatsheetseries.owasp.org/cheatsheets/HTML5_Security_Cheat_Sheet.html

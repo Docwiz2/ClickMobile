@@ -36,5 +36,5 @@ ids.tablet.click();ids.home.click();click("Settings");click("Multitasking & Gest
 
 ids.phone.click();ids.home.click();click("App Library");click("Home");ok(ids.content.textContent.includes("Living Room Light"),"smart home route");click("Living Room Light");ok(st().homeLights,"smart home switch");ids.home.click();ids.power.click();ok(st().locked,"lock");ids.power.click();ok(ids.content.textContent.includes("Enter Passcode"),"passcode required");for(const key of ["1","2","3","4","5","6"])click(key);ok(!st().locked,"unlock via keypad");
 ids.home.click();click("Clock");click("Timer");allInputs()[0].value="5";click("Start");ok(st().timerEnd>0,"timer starts");click("Cancel timer");ok(st().timerEnd===0,"timer cancelled");
-ids.home.click();ids.admin.click();ok(!ids.adminOverlay.hidden,"admin overlay opens");click("Enable Managed Lost Mode",ids.adminOverlay);ok(st().remoteLost,"lost mode");click("Disable Managed Lost Mode",ids.adminOverlay);ok(!st().remoteLost,"admin recovers lost device");click("Close",ids.adminOverlay);
+ids.home.click();ids.admin.click();ok(!ids.adminOverlay.hidden,"admin overlay opens");click("Enable Managed Lost Mode",ids.adminOverlay);ok(!st().remoteLost,"unsupervised lost mode blocked");click("Close",ids.adminOverlay);
 console.log(n+" synthetic DOM assertions passed");

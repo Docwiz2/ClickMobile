@@ -33,3 +33,6 @@ Use Pointer Events with native scrolling plus explicit edge hit zones, keyboard 
 
 ## 0.4.0 release gate
 Use REALISM_AUDIT.md as an independent backlog and release checklist. Fixed fictional passcode only; no biometric data. Canvas video feature-detects APIs. All stock app entries clearly distinguish representative functions from completed features. Admin portal simulation only. Do not claim completion without actual reference comparisons.
+
+## 0.5.0 policy decisions
+Separate compliant-device and protected-app grant requirements. Supervised-only Managed Lost Mode. ADE is a training profile, not a real enrollment. Per-SSID config, data validation, virtual data transfer and storage quotas are partial. No release gate waived.

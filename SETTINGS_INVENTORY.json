@@ -1,5 +1,5 @@
 {
-  "version": "0.4.1",
+  "version": "0.5.0",
   "scope": "partial",
   "entries": [
     {
@@ -133,6 +133,30 @@
     {
       "path": "Admin center",
       "status": "representative two-device actions"
+    },
+    {
+      "path": "Wi-Fi > Network Details",
+      "status": "per-SSID IPv4/DNS/proxy preferences; IPv6 illustrative"
+    },
+    {
+      "path": "Privacy & Security > App Permissions",
+      "status": "camera consent; photos deny"
+    },
+    {
+      "path": "General > Accessories & Hardware",
+      "status": "representative controls"
+    },
+    {
+      "path": "Photos > Share",
+      "status": "virtual file transfer"
+    },
+    {
+      "path": "Admin > Enrollment",
+      "status": "supervised ADE and policy checks subset"
+    },
+    {
+      "path": "General > Device Storage",
+      "status": "partial quota and sanitization"
     }
   ],
   "reference": "RESEARCH_SOURCES.md",
