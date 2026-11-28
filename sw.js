@@ -1,5 +1,8 @@
 "use strict";
-const CACHE="clickmobile-071", ASSETS=["./","./index.html","./styles.css","./engine.js","./app.js","./visual.js","./icon.svg","./manifest.webmanifest"];
-self.addEventListener("install",e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS))));
-self.addEventListener("activate",e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith("clickmobile-")&&k!==CACHE).map(k=>caches.delete(k))))));
-self.addEventListener("fetch",e=>{if(e.request.method!=="GET"||new URL(e.request.url).origin!==self.location.origin)return;if(e.request.mode==="navigate"){e.respondWith(fetch(e.request).catch(()=>caches.match("./index.html")));return}if(ASSETS.some(a=>new URL(a,self.registration.scope).href===e.request.url))e.respondWith(caches.match(e.request).then(r=>r||fetch(e.request)));});
+const CACHE="clickmobile-072",PREFIX="clickmobile-",ASSETS=["./","./index.html","./styles.css","./engine.js","./app.js","./visual.js","./icon.svg","./manifest.webmanifest"];
+const root=new URL("./",self.registration.scope),shell=new URL("index.html",root).href,urls=new Set(ASSETS.map(a=>new URL(a,root).href));
+self.addEventListener("install",e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS.map(a=>new Request(new URL(a,root).href,{cache:"reload"}))))));
+self.addEventListener("activate",e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith(PREFIX)&&k!==CACHE).map(k=>caches.delete(k))))));
+self.addEventListener("fetch",e=>{const u=new URL(e.request.url);if(e.request.method!=="GET"||u.origin!==root.origin||!u.pathname.startsWith(root.pathname))return;if(u.searchParams.get("benchmark")==="1"||u.pathname.startsWith(root.pathname+"tests/"))return;
+if(e.request.mode==="navigate"&&(u.pathname===root.pathname||u.pathname===new URL(shell).pathname)){e.respondWith(caches.open(CACHE).then(c=>c.match(shell)).then(r=>r||fetch(e.request)));return}
+if(urls.has(u.href))e.respondWith(caches.open(CACHE).then(c=>c.match(e.request)).then(r=>r||fetch(e.request)))});

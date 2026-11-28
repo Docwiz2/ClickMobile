@@ -2,6 +2,8 @@ name: ClickMobile verification
 on:
   push:
     branches: [main]
+  pull_request:
+    branches: [main]
   workflow_dispatch:
 permissions:
   contents: read
@@ -39,6 +41,7 @@ jobs:
           node tests/render-scheduler.test.cjs
           node tests/responsive.test.cjs
           node tests/storage-candidate.test.cjs
+          node tests/service-worker.test.cjs
           node tests/dom-smoke.test.cjs
       - name: Real Chromium browser smoke test
         shell: bash
@@ -79,11 +82,7 @@ jobs:
           trap 'kill "$pid" 2>/dev/null || true' EXIT
           for i in {1..25}; do curl -fsS http://127.0.0.1:8768/tests/storage-browser.html >/dev/null && break; sleep 1; done
           chrome="$(command -v google-chrome || command -v chromium || command -v chromium-browser)"
-          profile="$(mktemp -d)"
-          "$chrome" --headless --disable-dev-shm-usage --no-first-run --user-data-dir="$profile" --virtual-time-budget=10000 --dump-dom http://127.0.0.1:8768/tests/storage-browser.html > /tmp/clickmobile-storage.html
-          cat /tmp/clickmobile-storage.html
-          grep -q 'id="result">PASS ' /tmp/clickmobile-storage.html
-          rm -rf "$profile"
+          node tests/run-browser.cjs "$chrome" http://127.0.0.1:8768/tests/storage-browser.html
 
       - name: Capture visual reference candidates
         if: always()
