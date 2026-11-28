@@ -41,6 +41,7 @@ jobs:
           node tests/render-scheduler.test.cjs
           node tests/responsive.test.cjs
           node tests/storage-candidate.test.cjs
+          node tests/depth.test.cjs
           node tests/service-worker.test.cjs
           node tests/dom-smoke.test.cjs
       - name: Real Chromium browser smoke test
@@ -94,6 +95,16 @@ jobs:
           for i in {1..25}; do curl -fsS http://127.0.0.1:8770/index.html >/dev/null && break; sleep 1; done
           chrome="$(command -v google-chrome || command -v chromium || command -v chromium-browser)"
           node tests/run-browser.cjs "$chrome" http://127.0.0.1:8770/tests/profile-browser.html
+      - name: Deep application browser acceptance
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -m http.server 8771 --bind 127.0.0.1 >/tmp/clickmobile-depth.log 2>&1 &
+          pid=$!
+          trap 'kill "$pid" 2>/dev/null || true' EXIT
+          for i in {1..25}; do curl -fsS http://127.0.0.1:8771/index.html >/dev/null && break; sleep 1; done
+          chrome="$(command -v google-chrome || command -v chromium || command -v chromium-browser)"
+          node tests/run-browser.cjs "$chrome" http://127.0.0.1:8771/tests/depth-browser.html
       - name: Real-time browser performance sample
         shell: bash
         run: |
