@@ -1,4 +1,4 @@
-# Project state — 0.5.1
+# Project state — 0.5.2
 Policy, networking and data integrity iteration. Not a complete replica.
 - Saved per-SSID IPv4/DNS/proxy/private address configuration; forget/reset clears records. IPv6 display illustrative only.
 - Separate compliance versus app-protection requirements, license check, VPN gate, policy conflict, supervised ADE scenario, managed app assignment, selective wipe for tagged data, supervised-only Managed Lost Mode.
@@ -8,3 +8,6 @@ Policy, networking and data integrity iteration. Not a complete replica.
 
 ## 0.5.1 corrective pass
 Teams route and work chat restored, separate work/personal mailboxes and draft/sent collections, stable IDs for new and migrated messages, tagged attachments, selective wipe, backup validation and numeric keyboard correction. 54 engine assertions passed; 10 shell engine assertions passed; 8 authentication/update assertions passed; 25 network, policy and persistence assertions passed; 8 mail identity and isolation assertions passed; 31 synthetic DOM assertions passed. Full data provenance, legacy trash migration, native keyboard, actual browser and visual checks remain incomplete.
+
+## 0.5.2 hardening
+Work context follows most recent app root, including App Store launches. Selective wipe scrubs tagged work data from current local backup and mail metadata, preserves personal data, and prevents restored work session. Additional network profile and enum sanitization. 54 engine assertions passed; 10 shell engine assertions passed; 8 authentication/update assertions passed; 25 network, policy and persistence assertions passed; 8 mail identity and isolation assertions passed; 7 backup and data lifecycle assertions passed; 36 synthetic DOM assertions passed. Real browser, physical device and complete coverage remain outstanding.
