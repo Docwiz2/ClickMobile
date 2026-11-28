@@ -32,3 +32,6 @@ Unchanged status/clock/island values and stable inspector/academy panels avoid r
 
 ## 0.7.0 responsive delivery
 63 synthetic DOM assertions passed; 13 responsive navigation and home-cache assertions passed; 14 rendering scheduler and geometry assertions passed. Mobile/tablet responsive host, TV mode, directional focus, bounded Home cache and CI viewport matrix configured. Actual browser and hardware validation pending. No CSS effects removed. Production storage migration remains open.
+
+## 0.7.1 corrective iteration
+63 synthetic DOM assertions passed; 13 responsive navigation and home-cache assertions passed; 8 storage migration schema assertions passed. TV focus fixes, exact viewport fixture sizing, stale long-press cancellation and isolated IndexedDB candidate. Native browser and physical measurements remain unconfirmed. No production migration.

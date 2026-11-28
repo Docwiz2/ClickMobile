@@ -46,3 +46,5 @@ Performance foundation: change-detected status/side panels, icon cache and opt-i
 0.6.4 further incremental rendering and storage benchmark implemented; browser/physical performance and quality gate remain open.
 
 0.7.0 M21-R cross-device layout and remote interaction implemented; physical/browser and performance acceptance remain open.
+
+0.7.1 TV focus and storage candidate; production IndexedDB and visual/performance acceptance remain open.
