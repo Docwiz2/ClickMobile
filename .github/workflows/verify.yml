@@ -43,6 +43,7 @@ jobs:
           node tests/storage-candidate.test.cjs
           node tests/depth.test.cjs
           node tests/records.test.cjs
+          node tests/reliability.test.cjs
           node tests/service-worker.test.cjs
           node tests/dom-smoke.test.cjs
       - name: Real Chromium browser smoke test
@@ -116,6 +117,26 @@ jobs:
           for i in {1..25}; do curl -fsS http://127.0.0.1:8772/index.html >/dev/null && break; sleep 1; done
           chrome="$(command -v google-chrome || command -v chromium || command -v chromium-browser)"
           node tests/run-browser.cjs "$chrome" http://127.0.0.1:8772/tests/offline-browser.html
+      - name: Actual browser quota rejection and recovery
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -m http.server 8773 --bind 127.0.0.1 >/tmp/clickmobile-quota.log 2>&1 &
+          pid=$!
+          trap 'kill "$pid" 2>/dev/null || true' EXIT
+          for i in {1..25}; do curl -fsS http://127.0.0.1:8773/tests/quota-browser.html >/dev/null && break; sleep 1; done
+          chrome="$(command -v google-chrome || command -v chromium || command -v chromium-browser)"
+          node tests/run-browser.cjs "$chrome" http://127.0.0.1:8773/tests/quota-browser.html
+      - name: Heavy application browser acceptance
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -m http.server 8774 --bind 127.0.0.1 >/tmp/clickmobile-heavy.log 2>&1 &
+          pid=$!
+          trap 'kill "$pid" 2>/dev/null || true' EXIT
+          for i in {1..25}; do curl -fsS http://127.0.0.1:8774/tests/heavy-browser.html >/dev/null && break; sleep 1; done
+          chrome="$(command -v google-chrome || command -v chromium || command -v chromium-browser)"
+          node tests/run-browser.cjs "$chrome" http://127.0.0.1:8774/tests/heavy-browser.html
       - name: Real-time browser performance sample
         shell: bash
         run: |
