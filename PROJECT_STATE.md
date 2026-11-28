@@ -1,4 +1,4 @@
-# Project state — 0.4.0
+# Project state — 0.4.1
 Fourth development slice, not finished. Prior functionality retained.
 ## New implementation
 - On-screen QWERTY keyboard, touch pinch/double click in camera/photos, App Library search, explicit Home Screen ordering/folders/hiding, widget visibility.
@@ -10,3 +10,6 @@ Fourth development slice, not finished. Prior functionality retained.
 54 engine assertions passed; 10 shell engine assertions passed; 16 synthetic DOM assertions passed; 8 new engine assertions passed. App, engine, service worker syntax checked. New browser behavior, recording, touch, physical comparison and audit not executed. No measured visual accuracy. Previous browser harness pending.
 ## Blockers and limitations
 No real OS, real Apple assets, Apple cloud, biometric enrollment or real network/payment access. Fixed passcode is intentionally public training-only. Keyboard overlays approximate, not native; physical touch/keyboard and actual Chromium need validation. Home drag behavior is experimental; explicit move/folder controls are supported. Video is ephemeral canvas output; not verified in browser, not persisted in Photos. Admin center representative, not exact Microsoft UI; policy and wipe semantics partial. Apps and Settings inventory still incomplete. No full security/accessibility audit or deployment verified. See REALISM_AUDIT.md for all outstanding work.
+
+## 0.4.1 corrective iteration
+Smart Home route collision fixed; independent admin access during managed lost mode; timer, stopwatch, alarms and world clocks; fictional News, TV and Games subsets; video media-src blob permission and stop on navigation; tablet window state cleared on reset. 54 engine assertions passed; 10 shell engine assertions passed; 16 synthetic DOM assertions passed; 8 authentication/update assertions passed. Expanded suite: 26 synthetic DOM assertions passed. Still no actual Chromium result, no physical screenshots, no complete audit. Clock notification timing works only while page is active; background browser timers may be throttled.

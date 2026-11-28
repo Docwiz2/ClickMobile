@@ -29,6 +29,7 @@ jobs:
           node --check sw.js
           node tests/engine.test.cjs
           node tests/shell.test.cjs
+          node tests/auth-update.test.cjs
           node tests/dom-smoke.test.cjs
       - name: Real Chromium browser smoke test
         shell: bash

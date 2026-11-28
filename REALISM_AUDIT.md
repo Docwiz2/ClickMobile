@@ -1,4 +1,4 @@
-# Realism and completeness audit — 0.4.0
+# Realism and completeness audit — 0.4.1
 Status values: implemented subset, representative, planned, reference needed. No entry is pixel-verified. No full completion claim.
 | Priority | Requirement | Evidence / remaining gap |
 |---|---|---|
@@ -22,3 +22,5 @@ Status values: implemented subset, representative, planned, reference needed. No
 | P1 | Distribution | ZIP root, actual Sites preview, PWA install/offline, cache update, browser performance on target PC |
 ## Release gates
 Never advertise complete or indistinguishable until independent reference inventory is exhausted, all supported controls have effect tests, actual browser screenshots are compared with authorized physical captures, touch and keyboard tested, all critical failures resolved, and limitations communicated. Future Apple versions require separate version profile.
+
+Corrective pass: Smart Home, clock and admin lock access improved; full reference and browser validation still pending.
