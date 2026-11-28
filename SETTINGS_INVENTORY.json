@@ -1,5 +1,5 @@
 {
-  "version": "0.7.4",
+  "version": "0.7.5",
   "scope": "partial, not a complete Apple menu inventory",
   "entries": [
     {
@@ -193,6 +193,15 @@
     {
       "path": "Reminders > All / Open / Flagged / Completed / Search",
       "status": "functional local subset; title-based identity, no full iCloud metadata sync"
+    },
+    {
+      "path": "Settings > Search",
+      "status": "search results and path labels, partial inventory",
+      "reference": "https://support.apple.com/en-mide/guide/iphone/iph079e1fe9d/27/ios/27"
+    },
+    {
+      "path": "Settings > Apps > FaceTime",
+      "status": "reachability/caller ID preferences, peer call state"
     }
   ],
   "reference": "RESEARCH_SOURCES.md",

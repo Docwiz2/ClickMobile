@@ -557,6 +557,62 @@
       "status": "functional account-group filtered mailbox",
       "reference": "https://support.apple.com/guide/iphone/search-for-email-iphb2eab8035/ios",
       "test": "tests/depth.test.cjs"
+    },
+    {
+      "label": "Action Button",
+      "status": "functional preference or explicitly labeled guided outcome subset",
+      "reference": "https://support.apple.com/en-mide/guide/iphone/iph079e1fe9d/27/ios/27",
+      "device": "phone only",
+      "test": "individual browser acceptance pending"
+    },
+    {
+      "label": "Apple Pencil",
+      "status": "functional preference or explicitly labeled guided outcome subset",
+      "reference": "https://support.apple.com/en-mide/guide/iphone/iph079e1fe9d/27/ios/27",
+      "device": "tablet only",
+      "test": "individual browser acceptance pending"
+    },
+    {
+      "label": "Control Center Settings",
+      "status": "functional preference or explicitly labeled guided outcome subset",
+      "reference": "https://support.apple.com/en-mide/guide/iphone/iph079e1fe9d/27/ios/27",
+      "device": "phone and tablet",
+      "test": "individual browser acceptance pending"
+    },
+    {
+      "label": "Search Settings",
+      "status": "functional preference or explicitly labeled guided outcome subset",
+      "reference": "https://support.apple.com/en-mide/guide/iphone/iph079e1fe9d/27/ios/27",
+      "device": "phone and tablet",
+      "test": "individual browser acceptance pending"
+    },
+    {
+      "label": "Siri",
+      "status": "functional preference or explicitly labeled guided outcome subset",
+      "reference": "https://support.apple.com/en-mide/guide/iphone/iph079e1fe9d/27/ios/27",
+      "device": "phone and tablet",
+      "test": "individual browser acceptance pending"
+    },
+    {
+      "label": "StandBy",
+      "status": "functional preference or explicitly labeled guided outcome subset",
+      "reference": "https://support.apple.com/en-mide/guide/iphone/iph079e1fe9d/27/ios/27",
+      "device": "phone only",
+      "test": "individual browser acceptance pending"
+    },
+    {
+      "label": "Emergency SOS",
+      "status": "functional preference or explicitly labeled guided outcome subset",
+      "reference": "https://support.apple.com/en-mide/guide/iphone/iph079e1fe9d/27/ios/27",
+      "device": "phone only",
+      "test": "individual browser acceptance pending"
+    },
+    {
+      "label": "Game Center",
+      "status": "functional preference or explicitly labeled guided outcome subset",
+      "reference": "https://support.apple.com/en-mide/guide/iphone/iph079e1fe9d/27/ios/27",
+      "device": "phone and tablet",
+      "test": "individual browser acceptance pending"
     }
   ]
 }
