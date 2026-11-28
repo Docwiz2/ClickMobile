@@ -1,0 +1,29 @@
+"use strict";
+// Minimal synthetic DOM for event wiring. Does not verify rendering, CSS or real browser behavior.
+const fs=require("node:fs"),path=require("node:path"),C=require("../engine.js");
+const root=path.join(__dirname,".."),app=fs.readFileSync(path.join(root,"app.js"),"utf8"),html=fs.readFileSync(path.join(root,"index.html"),"utf8");
+class El{
+constructor(tag="div"){this.tag=tag;this.children=[];this.listeners={};this.attrs={};this.dataset={};this.className="";this.text="";this.value="";this.hidden=false;this.disabled=false;this.classList={add:x=>this.className+=" "+x};this.style={}}
+append(...nodes){this.children.push(...nodes)}
+replaceChildren(...nodes){this.children=nodes;this.text=""}
+set textContent(v){this.text=String(v);this.children=[]}
+get textContent(){return this.text+this.children.map(x=>x.textContent).join("")}
+setAttribute(k,v){this.attrs[k]=v}
+addEventListener(k,v){this.listeners[k]=v}
+click(){if(this.disabled)throw Error("disabled");this.listeners.click?.()}
+}
+const ids=Object.fromEntries([...html.matchAll(/id="([^"]+)"/g)].map(m=>[m[1],new El("id")])),stored={};
+const document={getElementById:id=>ids[id]||null,createElement:tag=>new El(tag)};
+const localStorage={getItem:k=>stored[k]||null,setItem:(k,v)=>stored[k]=v};
+const window={confirm:()=>true},navigator={},location={protocol:"http:"};
+// Evaluate only the project's checked-in app source within the test harness, not user input.
+new Function("CM","document","localStorage","window","navigator","location","setInterval",app)(C,document,localStorage,window,navigator,location,()=>0);
+let n=0;function ok(v,m){if(!v)throw Error(m);n++}
+function all(el){return [el,...el.children.flatMap(all)]}
+function click(prefix,root=ids.content){const b=all(root).find(x=>x.tag==="button"&&!x.disabled&&(x.className==="appbutton"?x.children.at(-1)?.textContent===prefix:x.className.startsWith("lab")?x.textContent.includes(prefix):x.textContent.startsWith(prefix)));if(!b)throw Error("Not found: "+prefix+" in "+root.textContent.slice(0,500));b.click()}
+function st(){return JSON.parse(stored["clickmobile-v010"]).phone}
+click("Wi-Fi connected",ids.labs);ok(st().dns==="Broken","fault loaded");click("Settings");click("Wi-Fi");click("Corporate-Secure");click("Configure DNS");click("Automatic");ok(st().dns==="Automatic"&&st().labDone,"DNS lab UI resolves");
+click("Hotel Wi-Fi",ids.labs);click("Safari");click("Accept fictional guest terms");ok(st().captiveAccepted&&st().labDone,"portal");
+click("Enroll a personal",ids.labs);click("App Store");click("Company Portal");click("Company Portal");click("Sign in as training");click("Approve simulated MFA");click("Begin · Download");click("Open Settings to install");click("Install");ok(st().enrolled,"installed");ids.back.click();click("Complete device registration");click("Resolve passcode requirement");click("Training passcode");ok(st().registered&&st().passcode&&st().labDone,"enrollment resolves");ids.home.click();click("Wallet");click("Add training debit");click("Pay virtual merchant");ok(st().payments.length===1,"wallet");
+ids.home.click();ids.control.click();click("Wi-Fi ·");ok(st().wifi&&st().wifiPaused,"cc disconnected");
+ids.tablet.click();click("Settings");ok(!ids.content.textContent.includes("Cellular"),"wifi tablet excludes cellular");console.log(n+" synthetic DOM assertions passed");
