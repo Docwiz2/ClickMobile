@@ -43,3 +43,30 @@ jobs:
           "$chrome" --headless --disable-dev-shm-usage --no-first-run --user-data-dir="$(mktemp -d)" --window-size=1500,1100 --virtual-time-budget=10000 --dump-dom http://127.0.0.1:8765/tests/browser.html > /tmp/clickmobile-browser.html
           cat /tmp/clickmobile-browser.html
           grep -q 'id="result">PASS ' /tmp/clickmobile-browser.html
+
+      - name: Capture visual reference candidates
+        if: always()
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p visual-captures
+          python3 -m http.server 8766 --bind 127.0.0.1 >/tmp/clickmobile-visual.log 2>&1 &
+          pid=$!
+          trap 'kill "$pid" 2>/dev/null || true' EXIT
+          for i in {1..25}; do curl -fsS http://127.0.0.1:8766/index.html >/dev/null && break; sleep 1; done
+          chrome="$(command -v google-chrome || command -v chromium || command -v chromium-browser)"
+          for screen in phone-home phone-lock phone-settings phone-wifi phone-control phone-camera tablet-home tablet-settings tablet-windows; do
+            profile="$(mktemp -d)"
+            url="http://127.0.0.1:8766/tests/visual-fixture.html?screen=$screen"
+            "$chrome" --headless --disable-dev-shm-usage --no-first-run --user-data-dir="$profile" --window-size=1440,1100 --virtual-time-budget=2500 --screenshot="visual-captures/$screen.png" "$url"
+            rm -rf "$profile"
+          done
+          sha256sum visual-captures/*.png > visual-captures/SHA256SUMS.txt
+      - name: Store screenshot candidates
+        if: always()
+        uses: actions/upload-artifact@bbbca2ddaa5d8feaa63e36b76fdaad77386f024f # v7.0.0; pinned verified release
+        with:
+          name: clickmobile-visual-candidates
+          path: visual-captures/
+          if-no-files-found: warn
+          retention-days: 14

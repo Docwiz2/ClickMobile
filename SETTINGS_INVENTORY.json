@@ -1,5 +1,5 @@
 {
-  "version": "0.4.0",
+  "version": "0.4.1",
   "scope": "partial",
   "entries": [
     {
@@ -135,5 +135,6 @@
       "status": "representative two-device actions"
     }
   ],
-  "reference": "RESEARCH_SOURCES.md"
+  "reference": "RESEARCH_SOURCES.md",
+  "releaseGate": "Not exhaustive; no verified pixel-level screenshots"
 }

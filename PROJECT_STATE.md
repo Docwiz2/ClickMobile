@@ -13,3 +13,6 @@ No real OS, real Apple assets, Apple cloud, biometric enrollment or real network
 
 ## 0.4.1 corrective iteration
 Smart Home route collision fixed; independent admin access during managed lost mode; timer, stopwatch, alarms and world clocks; fictional News, TV and Games subsets; video media-src blob permission and stop on navigation; tablet window state cleared on reset. 54 engine assertions passed; 10 shell engine assertions passed; 16 synthetic DOM assertions passed; 8 authentication/update assertions passed. Expanded suite: 26 synthetic DOM assertions passed. Still no actual Chromium result, no physical screenshots, no complete audit. Clock notification timing works only while page is active; background browser timers may be throttled.
+
+## Visual evidence tooling
+Added nine-screen Chromium screenshot fixture, CI capture step and artifact upload pinned to verified official release SHA. VISUAL_VERIFICATION.md defines reference metadata, alignment, comparison and acceptance. No run or artifact confirmed; no physical reference measurements. The runtime still has zero external package dependencies; CI uses one pinned upload action.

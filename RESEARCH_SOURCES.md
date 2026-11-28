@@ -35,3 +35,10 @@
 - https://learn.microsoft.com/intune/app-management/protection/ref-settings-ios — app protection
 - https://developer.mozilla.org/en-US/docs/Web/API/Pointer_events/Pinch_zoom_gestures — pointer pinch
 - https://developer.mozilla.org/en-US/docs/Web/API/HTMLCanvasElement/captureStream — canvas media stream
+
+## Security and visual capture
+- https://cheatsheetseries.owasp.org/cheatsheets/JavaScript_and_TypeScript_Security_Cheat_Sheet.html
+- https://cheatsheetseries.owasp.org/cheatsheets/HTML5_Security_Cheat_Sheet.html
+- https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Content-Security-Policy/media-src
+- https://docs.github.com/en/actions/reference/security/secure-use
+- https://github.com/actions/upload-artifact/commit/bbbca2ddaa5d8feaa63e36b76fdaad77386f024f
