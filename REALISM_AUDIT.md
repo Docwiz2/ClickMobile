@@ -1,4 +1,4 @@
-# Realism and completeness audit — 0.5.2
+# Realism and completeness audit — 0.5.3
 Status values: implemented subset, representative, planned, reference needed. No entry is pixel-verified. No full completion claim.
 | Priority | Requirement | Evidence / remaining gap |
 |---|---|---|
@@ -31,3 +31,5 @@ Per-SSID settings, supervised-only Lost Mode, separate CA modes, license/policy/
 Mail identity and work/personal separation improved. Real-browser verification and full policy enforcement remain outstanding.
 
 Backup work-data cleanup and app-launch context corrected. Full native and external backup behavior not modeled.
+
+Four model profiles and initial live activity states added. Visual accuracy remains unmeasured.

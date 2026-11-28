@@ -33,6 +33,7 @@ jobs:
           node tests/policy-storage.test.cjs
           node tests/mail-isolation.test.cjs
           node tests/backup-lifecycle.test.cjs
+          node tests/models-activities.test.cjs
           node tests/dom-smoke.test.cjs
       - name: Real Chromium browser smoke test
         shell: bash

@@ -50,3 +50,11 @@
 - https://learn.microsoft.com/en-us/intune/app-management/protection/ref-settings-ios
 - https://learn.microsoft.com/en-us/intune/device-enrollment/apple/guide-ios-ipados
 - https://cheatsheetseries.owasp.org/cheatsheets/HTML5_Security_Cheat_Sheet.html
+
+## Display model and Live Activities references
+- https://support.apple.com/en-euro/148590
+- https://support.apple.com/en-asia/148591
+- https://support.apple.com/en-ca/125406
+- https://support.apple.com/en-qa/125407
+- https://support.apple.com/en-ca/guide/iphone/iph28f50d10d/27/ios/27
+- https://support.apple.com/en-ie/guide/iphone/iph7c3d96bab/27/ios/27

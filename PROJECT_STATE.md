@@ -1,4 +1,4 @@
-# Project state — 0.5.2
+# Project state — 0.5.3
 Policy, networking and data integrity iteration. Not a complete replica.
 - Saved per-SSID IPv4/DNS/proxy/private address configuration; forget/reset clears records. IPv6 display illustrative only.
 - Separate compliance versus app-protection requirements, license check, VPN gate, policy conflict, supervised ADE scenario, managed app assignment, selective wipe for tagged data, supervised-only Managed Lost Mode.
@@ -11,3 +11,6 @@ Teams route and work chat restored, separate work/personal mailboxes and draft/s
 
 ## 0.5.2 hardening
 Work context follows most recent app root, including App Store launches. Selective wipe scrubs tagged work data from current local backup and mail metadata, preserves personal data, and prevents restored work session. Additional network profile and enum sanitization. 54 engine assertions passed; 10 shell engine assertions passed; 8 authentication/update assertions passed; 25 network, policy and persistence assertions passed; 8 mail identity and isolation assertions passed; 7 backup and data lifecycle assertions passed; 36 synthetic DOM assertions passed. Real browser, physical device and complete coverage remain outstanding.
+
+## 0.5.3 device profiles
+Four selectable model profiles using Apple published panel resolution, responsive frame ratios, live timer/media Dynamic Island and pending notification badges. 54 engine assertions passed; 10 shell engine assertions passed; 8 authentication/update assertions passed; 25 network, policy and persistence assertions passed; 8 mail identity and isolation assertions passed; 7 backup and data lifecycle assertions passed; 8 device model and activity assertions passed; 40 synthetic DOM assertions passed. Logical scale assumed 3x/2x; frame ratios approximate, no physical screenshot or browser validation. Wi-Fi-only iPad remains the supported virtual radio model. Native Live Activities animation, hardware, per-app badges, full stock app parity and release gates outstanding.
