@@ -14,7 +14,7 @@ click(){if(this.disabled)throw Error("disabled");this.listeners.click?.()}
 }
 const ids=Object.fromEntries([...html.matchAll(/id="([^"]+)"/g)].map(m=>[m[1],new El("id")])),stored={};
 const document={getElementById:id=>ids[id]||null,createElement:tag=>new El(tag)};
-const localStorage={getItem:k=>stored[k]||null,setItem:(k,v)=>stored[k]=v};
+let writeCount=0;const localStorage={getItem:k=>stored[k]||null,setItem:(k,v)=>{writeCount++;stored[k]=v}};
 const window={confirm:()=>true},navigator={},location={protocol:"http:"};let tickCallback=null;
 // Evaluate only the project's checked-in app source within the test harness, not user input.
 new Function("CM","CMVisual","document","localStorage","window","navigator","location","setInterval",app)(C,CMVisual,document,localStorage,window,navigator,location,fn=>{tickCallback=fn;return 0});
@@ -52,4 +52,5 @@ ids.home.click();ids.workflows.click();click("Pair Apple Watch");ok(ids.content.
 
 ids.home.click();click("Photos");click("Edit");click("Mono");click("Square");click("Exposure +1");click("Done");ok(st().photos[0].style==="Mono"&&st().photos[0].crop==="Square","photo edit saved");ok(decodeURIComponent(st().photos[0].src).includes('viewBox="80 0 480 480"'),"export reflects edited crop");
 ids.home.click();click("Settings");click("Battery");click("Inject thermal condition");click("Temperature Warning");ok(ids.content.textContent.includes("needs to cool down"),"thermal warning screen");click("Allow device to cool");ok(st().thermalState==="Normal","thermal recovery");
+ids.home.click();click("Settings");click("Accessibility");const beforeAccess=ids.content.children[0];const beforeBold=st().boldText;click("Bold Text");ok(ids.content.children[0]===beforeAccess&&st().boldText!==beforeBold,"style toggle retains settings pane");ids.home.click();click("Settings");click("Display & Brightness");click("Brightness");const beforeBrightness=ids.content.children[0];click("50");ok(ids.content.children[0]===beforeBrightness&&st().brightness===50,"style choice retains pane");const writes=writeCount;click("50");ok(writeCount===writes,"identical state not written twice");
 const beforeBenchmark=JSON.stringify(stored);new Function("CM","CMVisual","document","localStorage","window","navigator","location","setInterval",app)(C,CMVisual,document,localStorage,window,navigator,{protocol:"http:",search:"?benchmark=1"},()=>0);ids.home.click();click("Settings");click("Wi-Fi");click("Wi-Fi");ok(JSON.stringify(stored)===beforeBenchmark,"benchmark never writes saved training state");console.log(n+" synthetic DOM assertions passed");

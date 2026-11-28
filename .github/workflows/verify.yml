@@ -36,6 +36,7 @@ jobs:
           node tests/models-activities.test.cjs
           node tests/guided-workflows.test.cjs
           node tests/photo-thermal.test.cjs
+          node tests/render-scheduler.test.cjs
           node tests/dom-smoke.test.cjs
       - name: Real Chromium browser smoke test
         shell: bash

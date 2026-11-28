@@ -1,4 +1,4 @@
-# Realism and completeness audit — 0.6.2
+# Realism and completeness audit — 0.6.3
 Status values: implemented subset, representative, planned, reference needed. No entry is pixel-verified. No full completion claim.
 | Priority | Requirement | Evidence / remaining gap |
 |---|---|---|
@@ -40,3 +40,5 @@ User authorized representative interactive outcome screens for non-emulatable fe
 Thermal charging and synthetic photo editing have functional subsets. No real hardware or optical processing. App suspension and external display state retention are not completed.
 
 Performance foundation: change-detected status/side panels, icon cache and opt-in benchmark. No measured FPS or visual equivalence. M20-P remains open.
+
+0.6.3 gesture/presentation scheduling and partial render optimizations implemented; full M20-P and physical/browser measurements remain open.

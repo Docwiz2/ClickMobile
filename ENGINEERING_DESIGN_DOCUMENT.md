@@ -1,4 +1,4 @@
-# ClickMobile Engineering Design Document — 0.6.2
+# ClickMobile Engineering Design Document — 0.6.3
 Date: 2026-11-28. Owner: Docwiz2. Status: foundation, not full release.
 
 ## Mission and scope
@@ -69,3 +69,11 @@ Keep DOM/CSS for text, layout, scrolling, focus, accessibility and compositing. 
 - https://developer.mozilla.org/en-US/docs/Web/API/Web_Storage_API
 - https://developer.chrome.com/docs/devtools/performance/reference
 - https://cheatsheetseries.owasp.org/cheatsheets/DOM_based_XSS_Prevention_Cheat_Sheet.html
+
+## M20-P implementation increment 0.6.3
+- In-place patching of whitelisted pure display/accessibility settings; retains DOM and scroll. iPad Settings sidebar cached by device identity and displayed state. Other mutable routes continue full rendering until dependency tracking is proven. Same-route rebuilds preserve outer scroll; focus preservation remains partial.
+- Latest-pointer frame batching; one geometry sample per animation frame, translation via transform while dragging and final committed geometry, resize bounds, final flush and pointer cancellation. Pinch/wheel updates share frame batching. No global layer promotion. Pointer physics and real touch still need browser tests.
+- Deadline-based presentation wakeups: minute clock, active countdown deadline/seconds, 100 ms visible running stopwatch, visibility-aware painting. Cached locale formatters. Browser throttling prevents guaranteed background alarm delivery. Reconcile on visibility change.
+- Identical durable snapshots skip localStorage writes; cross-tab storage events invalidate comparison. No asynchronous storage migration or loss of existing persistence guarantees. Lazy gallery decode only; retain source resolution and CSS effects. Repeated diagnostic calculations reduced. Existing no-dependency architecture retained.
+- Targeted synthetic assertions: 56 synthetic DOM assertions passed; 12 rendering scheduler and geometry assertions passed. Full suite and real-browser performance validation required. No measured speedup yet. IndexedDB, deeper keyed rendering, app-module lazy loading, blur optimization and workers require benchmark/prototype and quality validation; not marked complete.
+- Security review references: https://cheatsheetseries.owasp.org/cheatsheets/HTML5_Security_Cheat_Sheet.html ; https://cheatsheetseries.owasp.org/cheatsheets/JavaScript_and_TypeScript_Security_Cheat_Sheet.html ; https://web.dev/articles/animations-guide ; https://developer.mozilla.org/en-US/docs/Web/API/Page_Visibility_API . No new dependencies or permissions.
