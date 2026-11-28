@@ -15,13 +15,14 @@ click(){if(this.disabled)throw Error("disabled");this.listeners.click?.()}
 const ids=Object.fromEntries([...html.matchAll(/id="([^"]+)"/g)].map(m=>[m[1],new El("id")])),stored={};
 const document={getElementById:id=>ids[id]||null,createElement:tag=>new El(tag)};
 const localStorage={getItem:k=>stored[k]||null,setItem:(k,v)=>stored[k]=v};
-const window={confirm:()=>true},navigator={},location={protocol:"http:"};
+const window={confirm:()=>true},navigator={},location={protocol:"http:"};let tickCallback=null;
 // Evaluate only the project's checked-in app source within the test harness, not user input.
-new Function("CM","CMVisual","document","localStorage","window","navigator","location","setInterval",app)(C,CMVisual,document,localStorage,window,navigator,location,()=>0);
+new Function("CM","CMVisual","document","localStorage","window","navigator","location","setInterval",app)(C,CMVisual,document,localStorage,window,navigator,location,fn=>{tickCallback=fn;return 0});
 let n=0;function ok(v,m){if(!v)throw Error(m);n++}
 function all(el){return [el,...el.children.flatMap(all)]}
 function click(prefix,root=ids.content){const b=all(root).find(x=>x.tag==="button"&&!x.disabled&&(x.className==="appbutton"?x.children.at(-1)?.textContent===prefix:x.className.startsWith("lab")?x.textContent.includes(prefix):x.textContent.startsWith(prefix)));if(!b)throw Error("Not found: "+prefix+" in "+root.textContent.slice(0,500));b.click()}
 function st(){return JSON.parse(stored["clickmobile-v010"]).phone}
+const initialStatus=ids.status.children[0],initialLab=ids.labs.children[0],initialDiagnostic=ids.diagnostics.children[0];tickCallback();ok(ids.status.children[0]===initialStatus,"unchanged clock tick retains status nodes");click("Settings");ok(ids.labs.children[0]===initialLab,"unchanged academy retains nodes");ok(ids.diagnostics.children[0]===initialDiagnostic,"unchanged inspector retains nodes");ids.home.click();
 click("Wi-Fi connected",ids.labs);ok(st().dns==="Broken","fault loaded");click("Settings");click("Wi-Fi");click("Corporate-Secure");click("Configure DNS");click("Automatic");ok(st().dns==="Automatic"&&st().labDone,"DNS lab UI resolves");
 click("Hotel Wi-Fi",ids.labs);click("Safari");click("Accept fictional guest terms");ok(st().captiveAccepted&&st().labDone,"portal");
 click("Enroll a personal",ids.labs);click("App Store");click("Company Portal");click("Company Portal");click("Sign in as training");click("Approve simulated MFA");click("Begin · Download");click("Open Settings to install");click("Install");ok(st().enrolled,"installed");ids.back.click();click("Complete device registration");click("Resolve passcode requirement");click("Training passcode");ok(st().registered&&st().passcode&&st().labDone,"enrollment resolves");ids.home.click();click("Wallet");click("Add training debit");click("Pay virtual merchant");ok(st().payments.length===1,"wallet");
@@ -51,4 +52,4 @@ ids.home.click();ids.workflows.click();click("Pair Apple Watch");ok(ids.content.
 
 ids.home.click();click("Photos");click("Edit");click("Mono");click("Square");click("Exposure +1");click("Done");ok(st().photos[0].style==="Mono"&&st().photos[0].crop==="Square","photo edit saved");ok(decodeURIComponent(st().photos[0].src).includes('viewBox="80 0 480 480"'),"export reflects edited crop");
 ids.home.click();click("Settings");click("Battery");click("Inject thermal condition");click("Temperature Warning");ok(ids.content.textContent.includes("needs to cool down"),"thermal warning screen");click("Allow device to cool");ok(st().thermalState==="Normal","thermal recovery");
-console.log(n+" synthetic DOM assertions passed");
+const beforeBenchmark=JSON.stringify(stored);new Function("CM","CMVisual","document","localStorage","window","navigator","location","setInterval",app)(C,CMVisual,document,localStorage,window,navigator,{protocol:"http:",search:"?benchmark=1"},()=>0);ids.home.click();click("Settings");click("Wi-Fi");click("Wi-Fi");ok(JSON.stringify(stored)===beforeBenchmark,"benchmark never writes saved training state");console.log(n+" synthetic DOM assertions passed");

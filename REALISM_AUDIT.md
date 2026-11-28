@@ -1,4 +1,4 @@
-# Realism and completeness audit — 0.6.1
+# Realism and completeness audit — 0.6.2
 Status values: implemented subset, representative, planned, reference needed. No entry is pixel-verified. No full completion claim.
 | Priority | Requirement | Evidence / remaining gap |
 |---|---|---|
@@ -38,3 +38,5 @@ Four model profiles and initial live activity states added. Visual accuracy rema
 User authorized representative interactive outcome screens for non-emulatable features. Guided sequences do not close native fidelity gates. EAP-TLS and external-display state added; no physical networking or monitor. See workflow inventory in engine.js. Real browser and reference validation still outstanding.
 
 Thermal charging and synthetic photo editing have functional subsets. No real hardware or optical processing. App suspension and external display state retention are not completed.
+
+Performance foundation: change-detected status/side panels, icon cache and opt-in benchmark. No measured FPS or visual equivalence. M20-P remains open.

@@ -1,4 +1,4 @@
-# ClickMobile Engineering Design Document — 0.4.0
+# ClickMobile Engineering Design Document — 0.6.2
 Date: 2026-11-28. Owner: Docwiz2. Status: foundation, not full release.
 
 ## Mission and scope
@@ -39,3 +39,33 @@ Separate compliant-device and protected-app grant requirements. Supervised-only 
 
 ## 0.6.0 guided fallback architecture
 Provide a separate authored workflow registry with screen title, action options, rejection feedback, completion condition and outcome. Keep native functional state separate from guided demonstration state, mark approximations explicitly, and restrict device-specific tasks. No claim of native fidelity from workflow completion. Preserve original release gates.
+
+## M20-P — Quality-preserving rendering performance (2026-11-28)
+### Baseline and constraints
+Reference baseline 560d95abcc92cacb03f3139a2c1ceba1f63b7941 (0.6.1): no confirmed real-browser FPS, input-to-paint latency, GPU or memory benchmark. 526 deterministic assertions are functional evidence only. Static HTML/CSS/JS/SVG, no compilation, dark-first, retain all simulation features and default visual appearance. Legacy target Intel NUC6i5SYH / i5-6260U / Iris 540 / 32 GB Windows 10; an accelerated supported browser and 60 Hz physical display are prerequisites for 60 FPS. Modern 120 Hz devices are a separate tier. Static screens should not render continuously.
+### Prioritized design
+- P0: eliminate redundant status/clock/island/timer writes, repeated inspector and Academy rebuilds, repeated static SVG data URI creation. Implement change detection and bounded icon cache. Keep durable synchronous persistence for normal training in this iteration.
+- P0: most actions rebuild the whole content pane. Next introduce keyed route components with explicit invalidation; retain scroll, focus and callback correctness. Do not cache mutable application screens blindly.
+- P0: iPad drag/resize writes geometry per pointer event. Coalesce to one requestAnimationFrame update, use temporary transform for movement then commit geometry at release; resize at most once/frame; flush final coordinates and handle capture/cancel. No global will-change.
+- P1: live backdrop blur, brightness filters, shadows and size transitions can consume GPU resources. Profile first, bound blur regions, avoid animating blur, use equivalent static cached backdrops only if comparison passes. Prefer transform/opacity transitions; preserve glass, shadows, typography, colors, resolution and reduced motion. Review combined brightness/Night Shift behavior separately; no unapproved change to appearance.
+- P1: save serializes both devices and writes synchronous localStorage including media. Benchmark full gallery and backup; later use IndexedDB transactional records and blob storage, coalesced writes with explicit durable confirmation for critical actions, tested migration and recovery. No premature durability tradeoff.
+- P1: schedule timer updates by deadlines, cache Intl formatters where safe, pause unnecessary presentation while hidden and reconcile timer/alarm state on return. Record canvas media only while requested. Use workers only for measured bottlenecks; no continuous global animation loop.
+### Proposed acceptance budgets (not measurements)
+Legacy 60 Hz: 16.67 ms refresh interval; script+layout+paint target <=10 ms p95 during steady interactions; >=95% representative animation frame intervals within 1.5 refresh intervals; no repeated >50 ms long frames. Routine physical input-to-next-paint p95 <=50 ms target; complex iPad/media <=100 ms. Modern 120 Hz: 8.33 ms interval and <=5 ms work p95 target. Actual refresh depends on browser and display. Idle: zero repeated DOM replacements on unchanged screen, target <1% browser process CPU above blank-tab baseline over 60 s. Memory: provisional <=150 MB incremental renderer memory for ordinary navigation, <=250 MB for media/multitasking fixture where metrics available; retained heap should plateau after 100 open/close cycles. Startup <=1 s warm, <=2 s cold to interactive on legacy local/LAN fixture; network results separate. Compressed shell <=500 KB excluding optional assets. No artificial VRAM claims.
+### Reproducible test plan
+1. Compare baseline and candidate on same browser/OS, hardware acceleration, refresh, DPR, zoom, viewport and fictional fixtures. Five runs, discard warm-up, report median and p95 plus raw data. No extrapolation from CI to NUC.
+2. tests/performance.html is an opt-in isolated benchmark reporting rAF cadence, synchronous programmatic click cost, two-rAF latency proxy and post-action frame intervals across phone/tablet Home, Settings, Wi-Fi, Back and Camera. No normal persistent data read or written. Two-rAF proxy is not INP, real physical input latency or physical FPS. Port same isolated harness to baseline separately for apples-to-apples comparison. Test normal persistence separately.
+3. Chrome/Edge DevTools Performance and Rendering stats: physical input, scrolling long Settings, Control Center, app opening, icon search, overlapping iPad windows, pinch, drag/resize, typing, full photo gallery, recording, external display and idle/background resume. Feature-detect PerformanceObserver event/long-animation-frame where supported. Capture actual frames and traces. Headless CI is not a physical GPU benchmark.
+4. Verify visual equivalence at matching viewport/DPR/theme; same geometry, typography, color, effects and dynamic masks. No loss of fidelity or functionality. Check touch, keyboard, accessibility, reduced motion, memory leaks, service worker upgrade, offline, storage migration and error handling. No weaker CSP, no external scripts or unsafe DOM markup; no real credentials.
+5. Release gate: P0 work measured against baseline, all regressions passed, no visual regression or data loss, targets met on actual legacy hardware or documented measured exception. No numeric speedup claims without data.
+### Architecture decision
+Keep DOM/CSS for text, layout, scrolling, focus, accessibility and compositing. Do not rewrite shell in WebGPU, Canvas or WASM; they do not eliminate browser layout and paint. Canvas/OffscreenCanvas for media or specialized drawing only; consider WebGPU, WASM or workers for isolated measured bottlenecks with fallback. No framework/build tool added. Full visual fidelity remains default; any lower-effect accessibility/performance mode is optional only.
+### References
+- https://web.dev/articles/rendering-performance
+- https://web.dev/articles/avoid-large-complex-layouts-and-layout-thrashing
+- https://web.dev/articles/optimize-inp
+- https://developer.mozilla.org/en-US/docs/Web/API/Window/requestAnimationFrame
+- https://developer.mozilla.org/en-US/docs/Web/API/Performance_API/Long_animation_frame_timing
+- https://developer.mozilla.org/en-US/docs/Web/API/Web_Storage_API
+- https://developer.chrome.com/docs/devtools/performance/reference
+- https://cheatsheetseries.owasp.org/cheatsheets/DOM_based_XSS_Prevention_Cheat_Sheet.html

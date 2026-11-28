@@ -20,3 +20,6 @@ Four selectable model profiles using Apple published panel resolution, responsiv
 
 ## 0.6.1 outcome refinement
 Temperature warning, charging pause/resume, generated SVG photographic style and crop controls, edit preview and persistent edited photo, category-specific guided illustrations and human-readable workflow titles. 351 guided workflow and network/display assertions passed; 6 photo rendering and thermal assertions passed; 49 synthetic DOM assertions passed. Actual rendering and physical validation remain unverified. Styles and crops are original synthetic image transformations, not Apple's processing.
+
+## 0.6.2 performance foundation
+Unchanged status/clock/island values and stable inspector/academy panels avoid redundant DOM rebuilds; original SVG icon data URIs cached. No CSS effect or resolution removed. Opt-in isolated benchmark (no normal storage read/write). 530 deterministic assertions passed, including DOM identity and isolated storage. No real-browser benchmark performed; budgets remain targets. M20-P keyed rendering, animation batching, storage migration and physical GPU measurement pending.
