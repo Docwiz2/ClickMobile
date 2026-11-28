@@ -36,3 +36,6 @@ Use REALISM_AUDIT.md as an independent backlog and release checklist. Fixed fict
 
 ## 0.5.0 policy decisions
 Separate compliant-device and protected-app grant requirements. Supervised-only Managed Lost Mode. ADE is a training profile, not a real enrollment. Per-SSID config, data validation, virtual data transfer and storage quotas are partial. No release gate waived.
+
+## 0.6.0 guided fallback architecture
+Provide a separate authored workflow registry with screen title, action options, rejection feedback, completion condition and outcome. Keep native functional state separate from guided demonstration state, mark approximations explicitly, and restrict device-specific tasks. No claim of native fidelity from workflow completion. Preserve original release gates.

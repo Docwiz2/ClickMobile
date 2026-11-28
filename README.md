@@ -1,5 +1,5 @@
 # ClickMobile
-Independent browser-based iPhone and iPad training lab. **0.5.3 development build**, not a complete device emulator.
+Independent browser-based iPhone and iPad training lab. **0.6.0 development build**, not a complete device emulator.
 
 No installation or compilation required. Serve the repository as static files with index.html as entry point. For GitHub Pages: Settings > Pages > Deploy from a branch > main > / (root). For ChatGPT Sites: use the ZIP of this repository as source reference, preserve static files and test the preview before publishing; import support and publishing are not verified here.
 
@@ -8,3 +8,5 @@ See [Engineering Design Document](ENGINEERING_DESIGN_DOCUMENT.md), [Project stat
 Touch or drag from the home indicator, upper corners or left edge. Alt+H/S/C/N and Escape provide keyboard navigation. Choose Windowed Apps on iPad for the window workspace. See PROJECT_STATE.md for limits.
 
 See REALISM_AUDIT.md for the release gates and outstanding requirements.
+
+Open Advanced training workflows for guided hardware and service outcomes.

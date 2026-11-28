@@ -58,3 +58,19 @@
 - https://support.apple.com/en-qa/125407
 - https://support.apple.com/en-ca/guide/iphone/iph28f50d10d/27/ios/27
 - https://support.apple.com/en-ie/guide/iphone/iph7c3d96bab/27/ios/27
+
+## 0.6.0 references
+- https://support.apple.com/en-ca/guide/deployment/depabc994b84/1/web/1.0
+- https://support.apple.com/en-us/105075
+- https://support.apple.com/en-gb/guide/ipad/ipad8baf19a7/ipados
+- https://support.apple.com/en-gb/guide/iphone/iph3e2e2281/27/ios/27
+- https://support.apple.com/guide/iphone/type-with-the-onscreen-keyboard-iph3c50f96e/27/ios/27
+- https://support.apple.com/guide/iphone/use-voice-control-iph2c21a3c88/27/ios/27
+- https://support.apple.com/en-us/101602
+- https://support.apple.com/en-gb/102659
+- https://support.apple.com/guide/iphone/use-video-conferencing-features-iphaa0b5671d/ios
+- https://support.apple.com/guide/iphone/shareplay-watch-listen-play-iphb657eb791/27/ios/27
+- https://support.apple.com/en-gb/guide/iphone/iphb08064d57/27/ios/27
+- https://learn.microsoft.com/en-us/intune/device-enrollment/apple/setup-account-driven-user
+- https://learn.microsoft.com/en-us/intune/device-enrollment/apple/setup-automated-ios
+- https://cheatsheetseries.owasp.org/cheatsheets/Web_Frontend_Security_Cheat_Sheet.html

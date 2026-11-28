@@ -1,5 +1,5 @@
 {
-  "version": "0.5.0",
+  "version": "0.6.0",
   "scope": "partial",
   "entries": [
     {
@@ -157,6 +157,30 @@
     {
       "path": "General > Device Storage",
       "status": "partial quota and sanitization"
+    },
+    {
+      "path": "Wi-Fi > Enterprise Authentication",
+      "status": "functional EAP-TLS training state"
+    },
+    {
+      "path": "Wi-Fi > IPv6 Diagnostics",
+      "status": "address/fault model only"
+    },
+    {
+      "path": "General > Background App Refresh",
+      "status": "preference and guided outcome"
+    },
+    {
+      "path": "Accessibility > VoiceOver / Switch Control / Voice Control / Guided Access",
+      "status": "guided outcome demonstrations"
+    },
+    {
+      "path": "iPad > External Display",
+      "status": "virtual window names transfer; not physical display"
+    },
+    {
+      "path": "Advanced training workflows",
+      "status": "29 guided scenarios; representative screens"
     }
   ],
   "reference": "RESEARCH_SOURCES.md",

@@ -1,4 +1,4 @@
-# Realism and completeness audit — 0.5.3
+# Realism and completeness audit — 0.6.0
 Status values: implemented subset, representative, planned, reference needed. No entry is pixel-verified. No full completion claim.
 | Priority | Requirement | Evidence / remaining gap |
 |---|---|---|
@@ -33,3 +33,6 @@ Mail identity and work/personal separation improved. Real-browser verification a
 Backup work-data cleanup and app-launch context corrected. Full native and external backup behavior not modeled.
 
 Four model profiles and initial live activity states added. Visual accuracy remains unmeasured.
+
+## Guided fallback decision
+User authorized representative interactive outcome screens for non-emulatable features. Guided sequences do not close native fidelity gates. EAP-TLS and external-display state added; no physical networking or monitor. See workflow inventory in engine.js. Real browser and reference validation still outstanding.

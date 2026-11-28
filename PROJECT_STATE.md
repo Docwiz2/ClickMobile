@@ -1,4 +1,4 @@
-# Project state — 0.5.3
+# Project state — 0.6.0
 Policy, networking and data integrity iteration. Not a complete replica.
 - Saved per-SSID IPv4/DNS/proxy/private address configuration; forget/reset clears records. IPv6 display illustrative only.
 - Separate compliance versus app-protection requirements, license check, VPN gate, policy conflict, supervised ADE scenario, managed app assignment, selective wipe for tagged data, supervised-only Managed Lost Mode.
@@ -14,3 +14,6 @@ Work context follows most recent app root, including App Store launches. Selecti
 
 ## 0.5.3 device profiles
 Four selectable model profiles using Apple published panel resolution, responsive frame ratios, live timer/media Dynamic Island and pending notification badges. 54 engine assertions passed; 10 shell engine assertions passed; 8 authentication/update assertions passed; 25 network, policy and persistence assertions passed; 8 mail identity and isolation assertions passed; 7 backup and data lifecycle assertions passed; 8 device model and activity assertions passed; 40 synthetic DOM assertions passed. Logical scale assumed 3x/2x; frame ratios approximate, no physical screenshot or browser validation. Wi-Fi-only iPad remains the supported virtual radio model. Native Live Activities animation, hardware, per-app badges, full stock app parity and release gates outstanding.
+
+## 0.6.0 guided outcome edition
+29 interactive guided sequences with correct/incorrect paths, persisted completion and device restrictions; EAP-TLS fictional trust/identity checks and certificate expiry, IPv6 diagnostic state, virtual external-display window transfer, sample predictive keyboard, persistent call controls, app entry points and separate admin workflow navigation. 351 guided workflow and network/display assertions passed; 45 synthetic DOM assertions passed. Prior tests to be rerun on committed source. Guided screens are educational approximations, not exact screenshots or complete native functionality. Physical-device comparisons, actual browser runs, full native app/settings coverage, security and performance certification remain open.
