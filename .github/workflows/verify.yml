@@ -84,6 +84,16 @@ jobs:
           chrome="$(command -v google-chrome || command -v chromium || command -v chromium-browser)"
           node tests/run-browser.cjs "$chrome" http://127.0.0.1:8768/tests/storage-browser.html
 
+      - name: Transactional storage profile integration
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -m http.server 8770 --bind 127.0.0.1 >/tmp/clickmobile-profile.log 2>&1 &
+          pid=$!
+          trap 'kill "$pid" 2>/dev/null || true' EXIT
+          for i in {1..25}; do curl -fsS http://127.0.0.1:8770/index.html >/dev/null && break; sleep 1; done
+          chrome="$(command -v google-chrome || command -v chromium || command -v chromium-browser)"
+          node tests/run-browser.cjs "$chrome" http://127.0.0.1:8770/tests/profile-browser.html
       - name: Real-time browser performance sample
         shell: bash
         run: |

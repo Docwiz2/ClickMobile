@@ -1,0 +1,530 @@
+{
+  "version": "0.7.4",
+  "scope": "Source-derived route labels only; not verified Apple menus",
+  "routes": [
+    {
+      "label": "About",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Accessibility",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Accessories & Hardware",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Add Account",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Add VPN Configuration",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Admin Lab",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "AirPods",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Alarms",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "App Permissions",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "App Store",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Appearance",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Apple Account",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Apps",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Assistive Menu",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Authenticator",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Background App Refresh",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Battery",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Battery Health",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Bluetooth",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Books",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Calculator",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Calendar",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Call",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Camera",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Camera Settings",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Cellular",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Cellular Data Options",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Charging",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Clock",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Company Portal",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Compass",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Compose",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Configure DNS",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Configure IP",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Configure Proxy",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Contacts",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Date & Time",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Device Storage",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Display & Brightness",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Draft Mail",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Enterprise Authentication",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Face Enrollment",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Face ID & Passcode",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "FaceTime",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "FaceTime Settings",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Files",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Find My",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Fitness",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Focus",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Freeform",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Games",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "General",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Health",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Home",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Home Screen & App Library",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "IPv6 Diagnostics",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Inbox",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Journal",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Keyboard",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Language & Region",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Liquid Glass",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Magnifier",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Mail",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Mail Accounts",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Mail Message",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Mail Settings",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Management Profile",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Maps",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Measure",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Messages",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Multitasking & Gestures",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Music",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Network Details",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "News",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Notes",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Notifications",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "OneDrive",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Outlook",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Passcode",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Passwords",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Personal Hotspot",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Phone",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Photo Booth",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Photos",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Podcasts",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Preview",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Privacy & Security",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Profile Details",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Recovery Training",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Reminders",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Reset Network Settings",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "SIMs",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Safari",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Safari Bookmarks",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Safari Profiles",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Safari Settings",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Safari Tabs",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Screen Time",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Sent Mail",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Settings",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Setup Assistant",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Shortcuts",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Software Update",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Sounds & Haptics",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Stocks",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Stopwatch",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "TV",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Teams",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Text Size",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Timer",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Tips",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Touch Accessibility",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Training Certificates",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Training Workflows",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Transfer or Reset",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Translate",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Trash Mail",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "VPN",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "VPN & Device Management",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Video Studio",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Voice Memos",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Wallet",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Wallet & Apple Pay",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Wallpaper",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Watch",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Weather",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Welcome",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Wi-Fi",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "World Clock",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "iCloud",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "iCloud Backup",
+      "status": "implemented route label; individual fidelity and coverage not yet rated"
+    }
+  ]
+}

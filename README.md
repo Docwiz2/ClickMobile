@@ -1,5 +1,5 @@
 # ClickMobile
-Independent browser-based iPhone and iPad training lab. **0.7.3 development build**, not a complete device emulator.
+Independent browser-based iPhone and iPad training lab. **0.7.4 development build**, not a complete device emulator.
 
 No installation or compilation required. Serve the repository as static files with index.html as entry point. For GitHub Pages: Settings > Pages > Deploy from a branch > main > / (root). For ChatGPT Sites: use the ZIP of this repository as source reference, preserve static files and test the preview before publishing; import support and publishing are not verified here.
 
@@ -14,3 +14,5 @@ Open Advanced training workflows for guided hardware and service outcomes.
 Performance: serve tests/performance.html to run an isolated browser benchmark; see M20-P in the engineering document. Actual FPS and input latency remain unmeasured.
 
 Responsive host supports phone/tablet/desktop layouts and an explicit TV view with arrow/OK/Back navigation where keys are exposed by the browser. Physical TV/browser verification pending.
+
+Optional transactional storage: select Try transactional storage. Copies legacy data on first use and maintains a separate profile. Export training backups before changing storage. Physical TV and touchscreen tests are out of the current release gate; responsive layouts retained.
