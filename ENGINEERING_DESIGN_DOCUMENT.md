@@ -1,4 +1,4 @@
-# ClickMobile Engineering Design Document — 0.6.3
+# ClickMobile Engineering Design Document — 0.6.4
 Date: 2026-11-28. Owner: Docwiz2. Status: foundation, not full release.
 
 ## Mission and scope
@@ -77,3 +77,8 @@ Keep DOM/CSS for text, layout, scrolling, focus, accessibility and compositing. 
 - Identical durable snapshots skip localStorage writes; cross-tab storage events invalidate comparison. No asynchronous storage migration or loss of existing persistence guarantees. Lazy gallery decode only; retain source resolution and CSS effects. Repeated diagnostic calculations reduced. Existing no-dependency architecture retained.
 - Targeted synthetic assertions: 56 synthetic DOM assertions passed; 12 rendering scheduler and geometry assertions passed. Full suite and real-browser performance validation required. No measured speedup yet. IndexedDB, deeper keyed rendering, app-module lazy loading, blur optimization and workers require benchmark/prototype and quality validation; not marked complete.
 - Security review references: https://cheatsheetseries.owasp.org/cheatsheets/HTML5_Security_Cheat_Sheet.html ; https://cheatsheetseries.owasp.org/cheatsheets/JavaScript_and_TypeScript_Security_Cheat_Sheet.html ; https://web.dev/articles/animations-guide ; https://developer.mozilla.org/en-US/docs/Web/API/Page_Visibility_API . No new dependencies or permissions.
+
+## M20-P second increment — 0.6.4
+Independent iPad window navigation patches only the target window, retaining sibling DOM and unsubmitted text. Ordinary Settings navigation skips full snapshot serialization unless a recent-app change or failed persistence requires it. Mutable data changes still commit synchronously. Static canvas backdrop reused during explicit recording; capture tracks and timers cleaned on setup failure. Stale frame callbacks invalidated even without cancellation support. Inactive device timer deadlines and active alarms processed without extra continuous frame loops; lock-screen Live Activity updates. Gallery source resolution, typography and all CSS materials retained.
+Performance lab includes an isolated 1 Mi-character synthetic storage comparison with temporary keys and database cleanup. IndexedDB transaction elapsed and synchronous localStorage write duration reported separately, not as equivalent metrics. No migration of training data. Real-browser tests added for Settings and independent iPad windows, unexecuted here. 61 synthetic DOM assertions passed; 14 rendering scheduler and geometry assertions passed.
+Decision: do not add a worker, WebGPU, full app-module lazy loading or alter blur/resolution solely on speculation. The core code is small; these require measured bottlenecks and actual browser comparison. Production IndexedDB migration, general keyed rendering, full device/GPU validation and pixel equivalence remain open. Existing no-build and security constraints unchanged.

@@ -26,3 +26,6 @@ Unchanged status/clock/island values and stable inspector/academy panels avoid r
 
 ## 0.6.3 rendering increment
 56 synthetic DOM assertions passed; 12 rendering scheduler and geometry assertions passed. Frame-coalesced gestures, transform-based window movement, deadline-driven visible status updates, in-place pure preference patching, stable iPad settings sidebar and identical snapshot write suppression. Lazy image decode, no effect/resolution changes. Actual browser performance unmeasured; full regression verification pending.
+
+## 0.6.4 performance refinement
+61 synthetic DOM assertions passed; 14 rendering scheduler and geometry assertions passed. Independent window navigation, reduced navigation serialization, cached media background and resource cleanup, timer deadlines across devices, local synthetic storage benchmark and browser regression additions. Full regression rerun and real browser measurements pending. No CSS quality settings removed; production IndexedDB migration not enabled.
