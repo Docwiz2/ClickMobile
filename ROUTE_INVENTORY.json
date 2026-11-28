@@ -1,5 +1,5 @@
 {
-  "version": "0.7.4",
+  "version": "0.7.5",
   "scope": "Source-derived route labels only; not verified Apple menus",
   "routes": [
     {
@@ -92,7 +92,9 @@
     },
     {
       "label": "Call",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "expanded functional training subset; not full native parity",
+      "device": "phone and tablet; installed apps and permissions apply",
+      "test": "tests/depth.test.cjs (engine subset)"
     },
     {
       "label": "Camera",
@@ -128,7 +130,9 @@
     },
     {
       "label": "Compose",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "expanded functional training subset; not full native parity",
+      "device": "phone and tablet; installed apps and permissions apply",
+      "test": "tests/depth.test.cjs (engine subset)"
     },
     {
       "label": "Configure DNS",
@@ -160,7 +164,9 @@
     },
     {
       "label": "Draft Mail",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "expanded functional training subset; not full native parity",
+      "device": "phone and tablet; installed apps and permissions apply",
+      "test": "tests/depth.test.cjs (engine subset)"
     },
     {
       "label": "Enterprise Authentication",
@@ -176,7 +182,9 @@
     },
     {
       "label": "FaceTime",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "expanded functional training subset; not full native parity",
+      "device": "phone and tablet; installed apps and permissions apply",
+      "test": "tests/depth.test.cjs (engine subset)"
     },
     {
       "label": "FaceTime Settings",
@@ -184,7 +192,9 @@
     },
     {
       "label": "Files",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "expanded functional training subset; not full native parity",
+      "device": "phone and tablet; installed apps and permissions apply",
+      "test": "tests/depth.test.cjs (engine subset)"
     },
     {
       "label": "Find My",
@@ -228,7 +238,9 @@
     },
     {
       "label": "Inbox",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "expanded functional training subset; not full native parity",
+      "device": "phone and tablet; installed apps and permissions apply",
+      "test": "tests/depth.test.cjs (engine subset)"
     },
     {
       "label": "Journal",
@@ -252,7 +264,9 @@
     },
     {
       "label": "Mail",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "expanded functional training subset; not full native parity",
+      "device": "phone and tablet; installed apps and permissions apply",
+      "test": "tests/depth.test.cjs (engine subset)"
     },
     {
       "label": "Mail Accounts",
@@ -260,7 +274,9 @@
     },
     {
       "label": "Mail Message",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "expanded functional training subset; not full native parity",
+      "device": "phone and tablet; installed apps and permissions apply",
+      "test": "tests/depth.test.cjs (engine subset)"
     },
     {
       "label": "Mail Settings",
@@ -308,7 +324,9 @@
     },
     {
       "label": "OneDrive",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "expanded functional training subset; not full native parity",
+      "device": "phone and tablet; installed apps and permissions apply",
+      "test": "tests/depth.test.cjs (engine subset)"
     },
     {
       "label": "Outlook",
@@ -468,7 +486,9 @@
     },
     {
       "label": "Trash Mail",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "expanded functional training subset; not full native parity",
+      "device": "phone and tablet; installed apps and permissions apply",
+      "test": "tests/depth.test.cjs (engine subset)"
     },
     {
       "label": "VPN",
@@ -525,6 +545,18 @@
     {
       "label": "iCloud Backup",
       "status": "implemented route label; individual fidelity and coverage not yet rated"
+    },
+    {
+      "label": "Unread Mail",
+      "status": "functional account-group filtered mailbox",
+      "reference": "https://support.apple.com/guide/iphone/search-for-email-iphb2eab8035/ios",
+      "test": "tests/depth.test.cjs"
+    },
+    {
+      "label": "Flagged Mail",
+      "status": "functional account-group filtered mailbox",
+      "reference": "https://support.apple.com/guide/iphone/search-for-email-iphb2eab8035/ios",
+      "test": "tests/depth.test.cjs"
     }
   ]
 }

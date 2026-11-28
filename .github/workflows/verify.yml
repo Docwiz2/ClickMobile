@@ -41,6 +41,7 @@ jobs:
           node tests/render-scheduler.test.cjs
           node tests/responsive.test.cjs
           node tests/storage-candidate.test.cjs
+          node tests/depth.test.cjs
           node tests/service-worker.test.cjs
           node tests/dom-smoke.test.cjs
       - name: Real Chromium browser smoke test

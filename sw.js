@@ -1,5 +1,5 @@
 "use strict";
-const CACHE="clickmobile-074",PREFIX="clickmobile-",ASSETS=["./","./index.html","./styles.css","./engine.js","./app.js","./visual.js","./storage-candidate.js","./icon.svg","./manifest.webmanifest"];
+const CACHE="clickmobile-075",PREFIX="clickmobile-",ASSETS=["./","./index.html","./styles.css","./engine.js","./app.js","./visual.js","./storage-candidate.js","./icon.svg","./manifest.webmanifest"];
 const root=new URL("./",self.registration.scope),shell=new URL("index.html",root).href,urls=new Set(ASSETS.map(a=>new URL(a,root).href));
 self.addEventListener("install",e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS.map(a=>new Request(new URL(a,root).href,{cache:"reload"}))))));
 self.addEventListener("activate",e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith(PREFIX)&&k!==CACHE).map(k=>caches.delete(k))))));
