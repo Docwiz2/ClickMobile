@@ -50,3 +50,5 @@ Performance foundation: change-detected status/side panels, icon cache and opt-i
 0.7.1 TV focus and storage candidate; production IndexedDB and visual/performance acceptance remain open.
 
 0.7.2 storage conflict, cache coherence and browser validation workflow hardened. No claim of actual browser certification or complete Apple fidelity.
+
+0.7.2 real Chromium and seven viewport checks passed, captures obtained. 0.7.3 corrects clipped dock and adds Home pages. Physical comparison and actual GPU timings still open.

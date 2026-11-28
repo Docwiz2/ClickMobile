@@ -84,6 +84,18 @@ jobs:
           chrome="$(command -v google-chrome || command -v chromium || command -v chromium-browser)"
           node tests/run-browser.cjs "$chrome" http://127.0.0.1:8768/tests/storage-browser.html
 
+      - name: Real-time browser performance sample
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -m http.server 8769 --bind 127.0.0.1 >/tmp/clickmobile-perf.log 2>&1 &
+          pid=$!
+          trap 'kill "$pid" 2>/dev/null || true' EXIT
+          for i in {1..25}; do curl -fsS http://127.0.0.1:8769/tests/performance.html >/dev/null && break; sleep 1; done
+          chrome="$(command -v google-chrome || command -v chromium || command -v chromium-browser)"
+          mkdir -p visual-captures
+          node tests/run-browser.cjs "$chrome" "http://127.0.0.1:8769/tests/performance.html?autorun=1" | tee visual-captures/performance-sample.txt
+
       - name: Capture visual reference candidates
         if: always()
         shell: bash
@@ -109,4 +121,19 @@ jobs:
           name: clickmobile-visual-candidates
           path: visual-captures/
           if-no-files-found: warn
+          retention-days: 14
+
+      - name: Package exact tested source with root index.html
+        if: success()
+        run: |
+          mkdir -p release-package
+          git archive --format=zip --output=release-package/ClickMobile-source.zip HEAD
+          unzip -l release-package/ClickMobile-source.zip | grep 'index.html'
+      - name: Store complete source package
+        if: success()
+        uses: actions/upload-artifact@bbbca2ddaa5d8feaa63e36b76fdaad77386f024f
+        with:
+          name: clickmobile-tested-source
+          path: release-package/ClickMobile-source.zip
+          if-no-files-found: error
           retention-days: 14
