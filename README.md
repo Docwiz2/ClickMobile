@@ -1,2 +1,6 @@
 # ClickMobile
-Mobile Simulation of the iPhone and iPad on the web
+Independent browser-based iPhone and iPad training lab. **0.1.0 foundation**, not a complete device emulator.
+
+No installation or compilation required. Serve the repository as static files with index.html as entry point. For GitHub Pages: Settings > Pages > Deploy from a branch > main > / (root). For ChatGPT Sites: use the ZIP of this repository as source reference, preserve static files and test the preview before publishing; import support and publishing are not verified here.
+
+See [Engineering Design Document](ENGINEERING_DESIGN_DOCUMENT.md), [Project state](PROJECT_STATE.md), and [engineering rules](AGENTS.md). Test engine: `node tests/engine.test.cjs` (optional developer/CI only). No real credentials or personal information. MIT original code; independent project, not affiliated with Apple or Microsoft.
