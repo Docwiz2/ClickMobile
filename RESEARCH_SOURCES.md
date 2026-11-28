@@ -18,3 +18,10 @@
 - https://support.apple.com/en-gb/guide/ipad/ipadb4ede9db/27/ipados/27 — menu bar.
 - https://support.apple.com/guide/iphone/get-started-with-facetime-iphc4774d8d8/27/ios/27 — activation and supported calling features.
 - Visual references reviewed: https://www.digitaltrends.com/phones/ios-27-hands-on-the-iphone-update-i-have-been-waiting-for/ (Appearance and Liquid Glass); https://www.apple.com/de/os/ipados/ (multitasking). Reference images not bundled; no matching captures or metric established.
+
+## 0.3.1 references
+- https://developer.mozilla.org/en-US/docs/Web/API/Pointer_events
+- https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/touch-action
+- https://support.apple.com/guide/iphone/change-notification-settings-iph7c3d96bab/27/ios/27
+- https://support.apple.com/guide/iphone/access-features-from-the-lock-screen-iphcd5c65ccf/27/ios/27
+- https://support.apple.com/guide/iphone/customize-your-safari-settings-iphb3100d149/27/ios/27

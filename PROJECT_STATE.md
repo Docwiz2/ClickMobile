@@ -1,4 +1,4 @@
-# Project state — 0.3.0
+# Project state — 0.3.1
 Third functional slice. Prior network and enterprise labs retained. No completeness or pixel-perfect claim.
 ## New
 - Original vector app artwork and wallpapers, revised settings geometry, glass material presets, bold text, text size, dark/tinted/large icons, brightness and Night Shift approximation.
@@ -9,3 +9,8 @@ Third functional slice. Prior network and enterprise labs retained. No completen
 Prior 54 engine assertions rerun (54 engine assertions passed); 6 new engine assertions and JavaScript parse checks passed during authoring. Existing synthetic DOM smoke test retained; actual browser, touch hardware, CSS/visual comparison, security and accessibility audit outstanding. See tests for scope.
 ## Limitations
 No actual Apple OS, native apps, biometric hardware, real cloud/network/payments or Apple assets. No verified pixel matching, no 2027 guesses. Gesture thresholds and visual materials approximate. Long press/context, browser gestures and window resize need physical touch/mouse validation. Native keyboard appearance, pinch/multi-finger gestures, app snapshots, actual Stage Manager groups, external monitor, comprehensive menu registry, many stock apps, complete camera/video, real virtual service protocols, iCloud sync conflict/deletion semantics, actual MDM portals and all other EDD requirements remain incomplete. Mail draft editing and unique message IDs not complete. Safari profiles/real web access absent; private state is virtual and locally persisted (not privacy browser). Camera images are SVG synthetic scenes, no real photos/video. Backup is local state snapshot; no recovery or migration fidelity. Security dependency audit not completed. No GitHub Pages or Sites deployment verified.
+
+## 0.3.1 review
+- Post-swipe click guard, enlarged edge target, lock screen battery/status and notification preview, zero-battery wake safeguard. Cross-device Messages and per-app notification controls. Safari Personal/Work/Private tabs and bookmark lists, private tabs clear at reload. Mail Bcc self and trash confirmation.
+- Existing regression: 54 engine assertions passed; 6 shell engine assertions passed; 8 synthetic DOM assertions passed. Four additional engine assertions passed. Expanded interaction checks: Expanded synthetic test did not pass; existing test retained.
+- Still no actual browser/physical-device test. Flashlight and volume are virtual preferences; no actual DSP or torch. Lock screen camera is training only, not real OS security. Safari history is not separated by profile. No exact visual claim. All EDD gaps remain tracked.
