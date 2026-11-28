@@ -1,5 +1,5 @@
 {
-  "version": "0.2.0",
+  "version": "0.3.0",
   "scope": "partial",
   "entries": [
     {
@@ -32,19 +32,51 @@
     },
     {
       "path": "Accessibility",
-      "status": "planned"
+      "status": "partial functional"
     },
     {
       "path": "Home Screen & App Library",
-      "status": "planned"
+      "status": "partial functional"
     },
     {
       "path": "Screen Time",
-      "status": "planned"
+      "status": "partial read-only"
     },
     {
       "path": "Sounds & Haptics",
-      "status": "planned"
+      "status": "preference only"
+    },
+    {
+      "path": "Appearance > Liquid Glass",
+      "status": "three-level approximation"
+    },
+    {
+      "path": "Appearance > Text Size",
+      "status": "functional"
+    },
+    {
+      "path": "Multitasking & Gestures",
+      "status": "partial window manager"
+    },
+    {
+      "path": "Apple Account > iCloud",
+      "status": "manual two-device sync"
+    },
+    {
+      "path": "iCloud Backup",
+      "status": "local snapshot"
+    },
+    {
+      "path": "General > Transfer or Reset > Setup Assistant",
+      "status": "representative optional wizard"
+    },
+    {
+      "path": "Device Storage",
+      "status": "counts only"
+    },
+    {
+      "path": "Software Update",
+      "status": "read-only target"
     }
   ],
   "reference": "RESEARCH_SOURCES.md"

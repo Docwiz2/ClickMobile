@@ -1,0 +1,3 @@
+"use strict";
+const C=require("../engine.js"),assert=require("node:assert/strict");
+const s=C.fresh();C.act(s,"tabAdd");assert(s.safariTabs.length===2&&s.safariActive===1);C.act(s,"safariPrivate",true);C.act(s,"tabAdd");assert(s.privateTabs.length===2&&s.safariTabs.length===2);C.act(s,"tabClose",1);assert(s.privateTabs.length===1&&s.privateActive===0);C.act(s,"recent","Notes");C.act(s,"recent","Mail");C.act(s,"recent","Notes");assert.equal(s.recent.join(","),"Notes,Mail");assert.equal(C.fresh("tablet").multitask,"Full Screen Apps");assert.equal(C.fresh().appearance,"Dark");console.log("6 shell engine assertions passed");

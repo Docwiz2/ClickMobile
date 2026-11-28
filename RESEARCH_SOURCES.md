@@ -6,3 +6,15 @@
 - Microsoft enrollment https://learn.microsoft.com/en-us/intune/device-enrollment/apple/guide-ios-ipados and https://learn.microsoft.com/intune/user-help/enrollment/enroll-ios — enrollment, registration, compliance.
 - Microsoft Conditional Access https://learn.microsoft.com/en-us/troubleshoot/mem/intune/device-protection/troubleshoot-conditional-access — policy gating and app protection.
 - OWASP https://cheatsheetseries.owasp.org/cheatsheets/JavaScript_and_TypeScript_Security_Cheat_Sheet.html — text DOM construction. No external runtime dependencies. Comprehensive audit outstanding.
+
+## 0.3.0 reference review
+- https://support.apple.com/guide/iphone/learn-gestures-to-navigate-iphone-iphfdf164cac/27/ios/27 — home and switcher gesture.
+- https://support.apple.com/en-ie/guide/iphone/iph75e97af9b/ios — basic tap, hold, swipe, scroll, zoom.
+- https://support.apple.com/guide/iphone/use-and-customize-control-center-iph59095ec58/27/ios/27 — Control Center gesture.
+- https://support.apple.com/en-ie/guide/iphone/iphfed2c4091/27/ios/27 — continuous Liquid Glass customization.
+- https://support.apple.com/en-ph/guide/iphone/iph385473442/27/ios/27 — home icon appearance.
+- https://support.apple.com/en-euro/guide/ipad/ipad08c9970c/27/ipados/27 — windowed apps, arranging windows.
+- https://support.apple.com/en-ie/125309 — windowed apps controls and multitasking.
+- https://support.apple.com/en-gb/guide/ipad/ipadb4ede9db/27/ipados/27 — menu bar.
+- https://support.apple.com/guide/iphone/get-started-with-facetime-iphc4774d8d8/27/ios/27 — activation and supported calling features.
+- Visual references reviewed: https://www.digitaltrends.com/phones/ios-27-hands-on-the-iphone-update-i-have-been-waiting-for/ (Appearance and Liquid Glass); https://www.apple.com/de/os/ipados/ (multitasking). Reference images not bundled; no matching captures or metric established.

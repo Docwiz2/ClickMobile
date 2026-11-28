@@ -1,4 +1,4 @@
-# ClickMobile Engineering Design Document — 0.2.0
+# ClickMobile Engineering Design Document — 0.3.0
 Date: 2026-11-28. Owner: Docwiz2. Status: foundation, not full release.
 
 ## Mission and scope
@@ -27,3 +27,6 @@ Reference inventory and device screenshot capture are outstanding.
 
 ## 0.2.0 implementation decisions
 Deterministic network routing, Wi-Fi precedence with cellular fallback when disconnected. App-based personal enrollment is one scenario, not universal. No real accounts or radio access. Full visual and browser testing mandatory.
+
+## 0.3.0 interaction and fidelity decisions
+Use Pointer Events with native scrolling plus explicit edge hit zones, keyboard alternative, no host-device changes. Gesture classifier thresholds are preliminary. Full-screen iPad is default; optional window manager with independent window navigation stacks, focus and drag/resize. CSS and original SVG approximation of glass and icons only; all model fidelity measured against authorized references later. Virtual photo is SVG export; no actual media capture. Local backup and sync are training models. Versioned source reference and regression tests required.

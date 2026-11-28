@@ -1,12 +1,11 @@
-# Project state — 0.2.0
-Second development slice, not a complete iOS/iPadOS replica.
-- Network: editable IPv4 address/subnet/gateway, DNS and manual proxy; DHCP renewal and fault, captive portal, secure network training join, cellular fallback, eSIM toggle, separate radio disconnect, network reset preserving modeled managed VPN.
-- VPN: editable server/remote ID/auth type; certificate failure, dependent disconnect.
-- Enterprise: fictional sign-in/MFA, profile download/install, registration, compliance, access gate, simplified app protection, retirement, admin lab, Authenticator, OneDrive.
-- Wallet fictional card and iPhone merchant payment, Contacts, Reminders, Calendar entry, basic calculator, Safari history, AirPods preferences, brightness effect and 24-hour time.
-- 12 assessed tickets. 54 engine assertions passed in authoring environment. Reproducible test included.
-- Existing core 0.1.0 features retained. No exact OS point-version claim. No physical or browser verification yet; no pixel matching. Proxy PAC, per-SSID settings, complete roaming, actual accessory DSP, full MDM admin portals, iPad multitasking, gesture navigation, visual accuracy and other stock apps remain incomplete. Four new settings categories explicitly planned. Camera still scene/metadata only. Training enrollment/policy UI representative, not exact. Retirement revokes access/removes Exchange account; full selective data wipe not implemented. Full security review, schema validation, CI and hosting remain unverified.
-- Next: browser smoke test, model inventory, gestures/iPad windows, visual icon improvements, app settings, network policy fidelity.
-
-## Additional validation
-JavaScript syntax parsed successfully for app.js, engine.js and sw.js. Eight synthetic DOM event-wiring assertions passed (DNS repair, captive portal, enrollment, payment, radio disconnect, Wi-Fi iPad). Reproducible optional developer test: node tests/dom-smoke.test.cjs. This is not an actual browser or visual test. No local compilation is needed to use the application.
+# Project state — 0.3.0
+Third functional slice. Prior network and enterprise labs retained. No completeness or pixel-perfect claim.
+## New
+- Original vector app artwork and wallpapers, revised settings geometry, glass material presets, bold text, text size, dark/tinted/large icons, brightness and Night Shift approximation.
+- Device-only mode; Pointer Events edge drags for mouse, touch and pen (bottom home/switcher, upper corners Control/Notification Center, left back); long press and context menu; keyboard Alt+H/S/C/N and Escape; recents, Spotlight, notifications and AssistiveTouch-style shortcut.
+- iPad Windowed Apps mode: independently navigable overlapping app windows, drag, resize, minimize, maximize, tile, dock and focus; Stage Manager is a labeled approximation using same workspace. Full screen mode remains default.
+- Mail mailboxes, inbox search, read/flag/trash/restore, draft creation, local cross-device delivery, signature and notification. Safari tabs, private-tab separation, bookmarks and history. Camera original vector scene with lens/zoom/exposure/grid/timer controls, export SVG and virtual Files. FaceTime call controls; no actual media connection. Optional Setup Assistant; local snapshot backup/restore, manual two-device contact/note/event/reminder sync with same fictional account.
+## Verification
+Prior 54 engine assertions rerun (54 engine assertions passed); 6 new engine assertions and JavaScript parse checks passed during authoring. Existing synthetic DOM smoke test retained; actual browser, touch hardware, CSS/visual comparison, security and accessibility audit outstanding. See tests for scope.
+## Limitations
+No actual Apple OS, native apps, biometric hardware, real cloud/network/payments or Apple assets. No verified pixel matching, no 2027 guesses. Gesture thresholds and visual materials approximate. Long press/context, browser gestures and window resize need physical touch/mouse validation. Native keyboard appearance, pinch/multi-finger gestures, app snapshots, actual Stage Manager groups, external monitor, comprehensive menu registry, many stock apps, complete camera/video, real virtual service protocols, iCloud sync conflict/deletion semantics, actual MDM portals and all other EDD requirements remain incomplete. Mail draft editing and unique message IDs not complete. Safari profiles/real web access absent; private state is virtual and locally persisted (not privacy browser). Camera images are SVG synthetic scenes, no real photos/video. Backup is local state snapshot; no recovery or migration fidelity. Security dependency audit not completed. No GitHub Pages or Sites deployment verified.
