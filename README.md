@@ -16,3 +16,5 @@ Performance: serve tests/performance.html to run an isolated browser benchmark; 
 Responsive host supports phone/tablet/desktop layouts and an explicit TV view with arrow/OK/Back navigation where keys are exposed by the browser. Physical TV/browser verification pending.
 
 Optional transactional storage: select Try transactional storage. Copies legacy data on first use and maintains a separate profile. Export training backups before changing storage. Physical TV and touchscreen tests are out of the current release gate; responsive layouts retained.
+
+Restore backup validates a local JSON training snapshot and requires confirmation before replacing both virtual devices in the active profile. Export first; original and transactional profiles are independent.
