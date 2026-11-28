@@ -1,5 +1,5 @@
 {
-  "version": "0.3.1",
+  "version": "0.4.0",
   "scope": "partial",
   "entries": [
     {
@@ -93,6 +93,46 @@
     {
       "path": "Apps > Mail > Bcc Self/Ask Before Deleting",
       "status": "functional training model"
+    },
+    {
+      "path": "General > Keyboard",
+      "status": "virtual QWERTY subset"
+    },
+    {
+      "path": "Face ID & Passcode",
+      "status": "fixed training code, simulated two scans"
+    },
+    {
+      "path": "General > Software Update",
+      "status": "synthetic download/install/fault"
+    },
+    {
+      "path": "General > Transfer or Reset > Recovery Training",
+      "status": "representative update/erase"
+    },
+    {
+      "path": "Home Screen > Edit Home",
+      "status": "order/folder/hide using explicit controls"
+    },
+    {
+      "path": "Screen Time",
+      "status": "manual 15-minute increments and limit"
+    },
+    {
+      "path": "FaceTime > Group / Share Screen",
+      "status": "representative state only"
+    },
+    {
+      "path": "Mail > Attachments / Drafts",
+      "status": "virtual attachment transfer and draft editing"
+    },
+    {
+      "path": "iPad > Stage Manager",
+      "status": "three local groups, not native layout"
+    },
+    {
+      "path": "Admin center",
+      "status": "representative two-device actions"
     }
   ],
   "reference": "RESEARCH_SOURCES.md"

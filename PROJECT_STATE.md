@@ -1,19 +1,12 @@
-# Project state — 0.3.1
-Third functional slice. Prior network and enterprise labs retained. No completeness or pixel-perfect claim.
-## New
-- Original vector app artwork and wallpapers, revised settings geometry, glass material presets, bold text, text size, dark/tinted/large icons, brightness and Night Shift approximation.
-- Device-only mode; Pointer Events edge drags for mouse, touch and pen (bottom home/switcher, upper corners Control/Notification Center, left back); long press and context menu; keyboard Alt+H/S/C/N and Escape; recents, Spotlight, notifications and AssistiveTouch-style shortcut.
-- iPad Windowed Apps mode: independently navigable overlapping app windows, drag, resize, minimize, maximize, tile, dock and focus; Stage Manager is a labeled approximation using same workspace. Full screen mode remains default.
-- Mail mailboxes, inbox search, read/flag/trash/restore, draft creation, local cross-device delivery, signature and notification. Safari tabs, private-tab separation, bookmarks and history. Camera original vector scene with lens/zoom/exposure/grid/timer controls, export SVG and virtual Files. FaceTime call controls; no actual media connection. Optional Setup Assistant; local snapshot backup/restore, manual two-device contact/note/event/reminder sync with same fictional account.
+# Project state — 0.4.0
+Fourth development slice, not finished. Prior functionality retained.
+## New implementation
+- On-screen QWERTY keyboard, touch pinch/double click in camera/photos, App Library search, explicit Home Screen ordering/folders/hiding, widget visibility.
+- Fixed fictional passcode keypad, face enrollment simulation, failed attempts, recovery/update state machine and training app time limit.
+- Safari and prior network/enterprise workflow preserved. Mail virtual attachment transfer/draft editing, FaceTime representative group/share controls, canvas video export (browser support required).
+- Stage Manager three named local window groups (approximation), separate virtual admin center with two device cards, policy toggle, session/certificate expiry, update fault, simulated lost mode, retire/wipe and local audit.
+- Additional stock-app training subsets including weather/maps/music/podcasts/books/notes-like tools/health/fitness/shortcuts/find/home/translate/tips/compass/measure/magnifier/preview. Some are explicit catalog/metadata-only screens, not complete apps.
 ## Verification
-Prior 54 engine assertions rerun (54 engine assertions passed); 6 new engine assertions and JavaScript parse checks passed during authoring. Existing synthetic DOM smoke test retained; actual browser, touch hardware, CSS/visual comparison, security and accessibility audit outstanding. See tests for scope.
-## Limitations
-No actual Apple OS, native apps, biometric hardware, real cloud/network/payments or Apple assets. No verified pixel matching, no 2027 guesses. Gesture thresholds and visual materials approximate. Long press/context, browser gestures and window resize need physical touch/mouse validation. Native keyboard appearance, pinch/multi-finger gestures, app snapshots, actual Stage Manager groups, external monitor, comprehensive menu registry, many stock apps, complete camera/video, real virtual service protocols, iCloud sync conflict/deletion semantics, actual MDM portals and all other EDD requirements remain incomplete. Mail draft editing and unique message IDs not complete. Safari profiles/real web access absent; private state is virtual and locally persisted (not privacy browser). Camera images are SVG synthetic scenes, no real photos/video. Backup is local state snapshot; no recovery or migration fidelity. Security dependency audit not completed. No GitHub Pages or Sites deployment verified.
-
-## 0.3.1 review
-- Post-swipe click guard, enlarged edge target, lock screen battery/status and notification preview, zero-battery wake safeguard. Cross-device Messages and per-app notification controls. Safari Personal/Work/Private tabs and bookmark lists, private tabs clear at reload. Mail Bcc self and trash confirmation.
-- Existing regression: 54 engine assertions passed; 6 shell engine assertions passed; 8 synthetic DOM assertions passed. Four additional engine assertions passed. Expanded interaction checks: Expanded synthetic test did not pass; existing test retained.
-- Still no actual browser/physical-device test. Flashlight and volume are virtual preferences; no actual DSP or torch. Lock screen camera is training only, not real OS security. Safari history is not separated by profile. No exact visual claim. All EDD gaps remain tracked.
-
-## Final verification for 0.3.1
-16 synthetic DOM assertions passed. 10 shell engine assertions passed. All synthetic tests now pass with scoped iPad settings selectors. Real Chromium test harness and GitHub Actions workflow added; actual run not yet verified. Physical comparisons are outstanding. No compiler is required for users.
+54 engine assertions passed; 10 shell engine assertions passed; 16 synthetic DOM assertions passed; 8 new engine assertions passed. App, engine, service worker syntax checked. New browser behavior, recording, touch, physical comparison and audit not executed. No measured visual accuracy. Previous browser harness pending.
+## Blockers and limitations
+No real OS, real Apple assets, Apple cloud, biometric enrollment or real network/payment access. Fixed passcode is intentionally public training-only. Keyboard overlays approximate, not native; physical touch/keyboard and actual Chromium need validation. Home drag behavior is experimental; explicit move/folder controls are supported. Video is ephemeral canvas output; not verified in browser, not persisted in Photos. Admin center representative, not exact Microsoft UI; policy and wipe semantics partial. Apps and Settings inventory still incomplete. No full security/accessibility audit or deployment verified. See REALISM_AUDIT.md for all outstanding work.

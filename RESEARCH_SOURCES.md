@@ -25,3 +25,13 @@
 - https://support.apple.com/guide/iphone/change-notification-settings-iph7c3d96bab/27/ios/27
 - https://support.apple.com/guide/iphone/access-features-from-the-lock-screen-iphcd5c65ccf/27/ios/27
 - https://support.apple.com/guide/iphone/customize-your-safari-settings-iphb3100d149/27/ios/27
+
+## 0.4.0 sources
+- https://support.apple.com/en-mide/guide/iphone/iph822ece7dd/27/ios/27 — Home Screen folders
+- https://support.apple.com/guide/iphone/welcome/27/ios/27 — stock app and settings inventory, FaceTime, camera, recovery
+- https://support.apple.com/en-ie/guide/ipad/ipad1240f36f/27/ipados/27 — Stage Manager groups
+- https://learn.microsoft.com/en-us/intune/fundamentals/platform-guide-ios-ipados — compliance and management
+- https://learn.microsoft.com/intune/device-security/compliance/ref-ios-ipados-settings — compliance settings
+- https://learn.microsoft.com/intune/app-management/protection/ref-settings-ios — app protection
+- https://developer.mozilla.org/en-US/docs/Web/API/Pointer_events/Pinch_zoom_gestures — pointer pinch
+- https://developer.mozilla.org/en-US/docs/Web/API/HTMLCanvasElement/captureStream — canvas media stream

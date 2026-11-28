@@ -1,0 +1,24 @@
+# Realism and completeness audit — 0.4.0
+Status values: implemented subset, representative, planned, reference needed. No entry is pixel-verified. No full completion claim.
+| Priority | Requirement | Evidence / remaining gap |
+|---|---|---|
+| P0 | Physical reference and screenshot matching | Missing authorized captures, exact hardware profiles, OS build and per-screen image metrics |
+| P0 | Real-browser / input | GitHub browser harness exists; execution not confirmed; touch, keyboard, pen, multi-pointer and mobile browser tests needed |
+| P0 | Menu completeness | Partial inventory; enumerate entire Apple iPhone/iPad guide and all conditional device/region/management branches |
+| P0 | Visual | Native app layouts, wallpaper rights, font metrics, icon sizes, device aspect ratios, animations, scroll physics, native sheets, keyboards, selection/caret, haptics |
+| P0 | iPad | Windows + three Stage Manager groups partial; external display, drag/drop, window persistence, app snapshots, keyboard shortcuts and native menus pending |
+| P0 | Security | Fictional fixed-code authentication, no real credentials; test persistence validation, CSP, import validation, private data separation, storage quotas, recovery, network isolation, security review |
+| P1 | Camera | SVG photos, limited canvas video; no actual camera, optics, HDR, RAW, editing, codecs, metadata or hardware capture |
+| P1 | Mail | Attachments and drafts partial; unique IDs, accounts/folders, threading, search, offline queue, junk, IMAP/Exchange sync |
+| P1 | FaceTime | Group and share indicators; actual virtual peer session, invitations, handoff, link joining, SharePlay, permissions and media effects pending |
+| P1 | Enterprise | Representative admin center; full Intune/Entra/Apple Business layouts, ADE, BYOD/account-driven enrollment, licensing, RBAC, policy conflicts, MAM, selective wipe, app assignment and audit pending |
+| P1 | Stock apps | Additional partial screens; TV, News, Games, Watch, Photo Booth, Passwords, Voice Memos and others incomplete |
+| P1 | Updates/recovery | Synthetic state transitions; signed packages, restore integrity, real migration, boot modes, activation lock and backups not exact |
+| P1 | Accessibility | Text/keyboard/AssistiveTouch partial; VoiceOver, Switch Control, Dynamic Type, contrast, focus, hearing and motor testing needed |
+| P1 | Networking | IPv6, per-network settings, EAP, certificates, roaming, DHCPv6, carrier plans, hotspot clients, VPN routes, MDM management, reconnection timing |
+| P1 | Data model | Stable IDs, per-app/device profile isolation, account sync/deletes, offline conflicts, quotas, migrations, error recovery |
+| P1 | Hardware | Accurate model-specific sensors, power/sleep/charging, buttons, cameras, accessibility hardware, Apple Pencil and accessories |
+| P1 | Training | Assessments by action sequence, blind tests, hints, scoring, repeatable fixtures, guided labs and accessibility curriculum |
+| P1 | Distribution | ZIP root, actual Sites preview, PWA install/offline, cache update, browser performance on target PC |
+## Release gates
+Never advertise complete or indistinguishable until independent reference inventory is exhausted, all supported controls have effect tests, actual browser screenshots are compared with authorized physical captures, touch and keyboard tested, all critical failures resolved, and limitations communicated. Future Apple versions require separate version profile.
