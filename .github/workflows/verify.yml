@@ -1,0 +1,44 @@
+name: ClickMobile verification
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Fetch exact public commit without third-party actions
+        shell: bash
+        env:
+          REPO: ${{ github.repository }}
+          REV: ${{ github.sha }}
+        run: |
+          set -euo pipefail
+          git init .
+          git remote add origin "https://github.com/$REPO.git"
+          git fetch --depth=1 origin "$REV"
+          git checkout --detach FETCH_HEAD
+      - name: Syntax and deterministic regressions
+        run: |
+          node --check app.js
+          node --check engine.js
+          node --check visual.js
+          node --check sw.js
+          node tests/engine.test.cjs
+          node tests/shell.test.cjs
+          node tests/dom-smoke.test.cjs
+      - name: Real Chromium browser smoke test
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -m http.server 8765 --bind 127.0.0.1 > /tmp/clickmobile-http.log 2>&1 &
+          pid=$!
+          trap 'kill "$pid" 2>/dev/null || true' EXIT
+          for i in {1..25}; do curl -fsS http://127.0.0.1:8765/index.html >/dev/null && break; sleep 1; done
+          chrome="$(command -v google-chrome || command -v chromium || command -v chromium-browser)"
+          "$chrome" --headless --disable-dev-shm-usage --no-first-run --user-data-dir="$(mktemp -d)" --window-size=1500,1100 --virtual-time-budget=10000 --dump-dom http://127.0.0.1:8765/tests/browser.html > /tmp/clickmobile-browser.html
+          cat /tmp/clickmobile-browser.html
+          grep -q 'id="result">PASS ' /tmp/clickmobile-browser.html

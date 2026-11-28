@@ -1,7 +1,7 @@
 "use strict";
 // Minimal synthetic DOM for event wiring. Does not verify rendering, CSS or real browser behavior.
 const fs=require("node:fs"),path=require("node:path"),C=require("../engine.js");
-const root=path.join(__dirname,".."),app=fs.readFileSync(path.join(root,"app.js"),"utf8"),html=fs.readFileSync(path.join(root,"index.html"),"utf8");
+const root=path.join(__dirname,".."),app=fs.readFileSync(path.join(root,"app.js"),"utf8"),html=fs.readFileSync(path.join(root,"index.html"),"utf8"),visual=fs.readFileSync(path.join(root,"visual.js"),"utf8");const CMVisual=new Function(visual+"\nreturn CMVisual;")();
 class El{
 constructor(tag="div"){this.tag=tag;this.children=[];this.listeners={};this.attrs={};this.dataset={};this.className="";this.text="";this.value="";this.hidden=false;this.disabled=false;this.classList={add:x=>this.className+=" "+x};this.style={}}
 append(...nodes){this.children.push(...nodes)}
@@ -17,7 +17,7 @@ const document={getElementById:id=>ids[id]||null,createElement:tag=>new El(tag)}
 const localStorage={getItem:k=>stored[k]||null,setItem:(k,v)=>stored[k]=v};
 const window={confirm:()=>true},navigator={},location={protocol:"http:"};
 // Evaluate only the project's checked-in app source within the test harness, not user input.
-new Function("CM","document","localStorage","window","navigator","location","setInterval",app)(C,document,localStorage,window,navigator,location,()=>0);
+new Function("CM","CMVisual","document","localStorage","window","navigator","location","setInterval",app)(C,CMVisual,document,localStorage,window,navigator,location,()=>0);
 let n=0;function ok(v,m){if(!v)throw Error(m);n++}
 function all(el){return [el,...el.children.flatMap(all)]}
 function click(prefix,root=ids.content){const b=all(root).find(x=>x.tag==="button"&&!x.disabled&&(x.className==="appbutton"?x.children.at(-1)?.textContent===prefix:x.className.startsWith("lab")?x.textContent.includes(prefix):x.textContent.startsWith(prefix)));if(!b)throw Error("Not found: "+prefix+" in "+root.textContent.slice(0,500));b.click()}
@@ -26,4 +26,11 @@ click("Wi-Fi connected",ids.labs);ok(st().dns==="Broken","fault loaded");click("
 click("Hotel Wi-Fi",ids.labs);click("Safari");click("Accept fictional guest terms");ok(st().captiveAccepted&&st().labDone,"portal");
 click("Enroll a personal",ids.labs);click("App Store");click("Company Portal");click("Company Portal");click("Sign in as training");click("Approve simulated MFA");click("Begin · Download");click("Open Settings to install");click("Install");ok(st().enrolled,"installed");ids.back.click();click("Complete device registration");click("Resolve passcode requirement");click("Training passcode");ok(st().registered&&st().passcode&&st().labDone,"enrollment resolves");ids.home.click();click("Wallet");click("Add training debit");click("Pay virtual merchant");ok(st().payments.length===1,"wallet");
 ids.home.click();ids.control.click();click("Wi-Fi ·");ok(st().wifi&&st().wifiPaused,"cc disconnected");
-ids.tablet.click();click("Settings");ok(!ids.content.textContent.includes("Cellular"),"wifi tablet excludes cellular");console.log(n+" synthetic DOM assertions passed");
+ids.tablet.click();click("Settings");ok(!ids.content.textContent.includes("Cellular"),"wifi tablet excludes cellular");
+ids.phone.click();ids.home.click();click("Messages");function allInputs(){return all(ids.content).filter(x=>x.tag==="input")}allInputs()[0].value="Offline message";click("Send");ok(!JSON.parse(stored["clickmobile-v010"]).tablet.receivedMessages.length,"offline delivery blocked");ids.restart.click();ids.home.click();click("Messages");allInputs()[0].value="Virtual hello";click("Send");ok(JSON.parse(stored["clickmobile-v010"]).tablet.receivedMessages.some(m=>m.text==="Virtual hello"),"cross-device message");
+ids.home.click();click("Camera");click("◉  Capture photo");ok(st().photos.length>0&&st().photos.at(-1).src.startsWith("data:image/svg+xml,"),"virtual image created");
+ids.home.click();click("Photos");click("Save to Files");ok(st().files.length>0,"file saved");
+ids.home.click();click("Safari");click("Tabs ");click("New Tab");ok(st().safariTabs.length===2,"new browser tab");
+click("Personal");click("Work");click("Tabs ");click("New Tab");ok(st().tabsWork.length===2,"work tab created");
+ids.tablet.click();ids.home.click();click("Settings");click("Multitasking & Gestures");let pane=all(ids.content).find(x=>x.className==="ios");click("Multitasking",pane);pane=all(ids.content).find(x=>x.className==="ios");click("Windowed Apps",pane);ids.back.click();click("Open window workspace");click("Notes");click("Safari");ok(all(ids.content).filter(x=>x.className==="virtualWindow").length===2,"two iPad windows");click("Tile");ok(all(ids.content).filter(x=>x.className==="virtualWindow").length===2,"tile retains both windows");
+console.log(n+" synthetic DOM assertions passed");

@@ -1,0 +1,23 @@
+"use strict";
+const frame=document.getElementById("sim"),result=document.getElementById("result");let count=0,started=false;
+function run(){if(started)return;const w=frame.contentWindow,d=frame.contentDocument;if(!d||!d.getElementById("home"))return;started=true;
+try{
+function ok(v,m){if(!v)throw Error(m);count++}
+function byId(id){const el=d.getElementById(id);if(!el)throw Error("Missing "+id);return el}
+function click(name,root=byId("content")){const els=[...root.querySelectorAll("button")];const el=els.find(e=>!e.disabled&&(e.getAttribute("aria-label")===name||e.textContent.trim()===name||e.textContent.trim().startsWith(name)));if(!el)throw Error("Button not found: "+name);el.click()}
+function stored(t="phone"){return JSON.parse(w.localStorage.getItem("clickmobile-v010"))[t]}
+function home(){byId("home").click()}
+function input(v){const el=byId("content").querySelector("input");if(!el)throw Error("Missing input");el.value=v;el.dispatchEvent(new w.Event("input",{bubbles:true}))}
+ok(d.querySelector(".screen")&&!d.querySelector(".screen").classList.contains("light"),"dark default");
+ok(w.getComputedStyle(d.querySelector(".device")).borderRadius!=="0px","device CSS loaded");
+click("Wi-Fi connected",byId("labs"));click("Settings");click("Wi-Fi");click("Corporate-Secure");click("Configure DNS");click("Automatic");ok(stored().labDone,"DNS repaired");
+home();click("Messages");input("Browser test message");click("Send");ok(stored("tablet").receivedMessages.some(x=>x.text==="Browser test message"),"cross device delivery");
+home();click("Camera");click("◉  Capture photo");ok(stored().photos.at(-1).src.startsWith("data:image/svg+xml,"),"camera file");
+home();click("Photos");ok(byId("content").querySelector("a[download]"),"image export available");
+home();click("Safari");click("Tabs ");click("New Tab");ok(stored().safariTabs.length===2,"Safari tab");
+byId("tablet").click();click("Settings");click("Multitasking & Gestures");click("Multitasking",byId("content").querySelector(".ios"));click("Windowed Apps",byId("content").querySelector(".ios"));byId("back").click();click("Open window workspace");click("Notes");click("Safari");ok(d.querySelectorAll(".virtualWindow").length===2,"two windows");click("Tile");ok(d.querySelectorAll(".virtualWindow").length===2,"tile");
+ok([...d.querySelectorAll(".virtualWindow")].every(e=>e.getBoundingClientRect().width>0),"windows rendered");
+result.textContent="PASS "+count+" browser assertions";
+}catch(e){result.textContent="FAIL "+count+" "+e.message}
+}
+frame.addEventListener("load",run);if(frame.contentDocument?.readyState==="complete")run();

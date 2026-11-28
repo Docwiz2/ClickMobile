@@ -1,5 +1,5 @@
 {
-  "version": "0.3.0",
+  "version": "0.3.1",
   "scope": "partial",
   "entries": [
     {
@@ -77,6 +77,22 @@
     {
       "path": "Software Update",
       "status": "read-only target"
+    },
+    {
+      "path": "Notifications > Mail/Messages/Photos",
+      "status": "partial functional"
+    },
+    {
+      "path": "Wallpaper > Lock Screen",
+      "status": "functional"
+    },
+    {
+      "path": "Safari > Profiles",
+      "status": "separate tabs/bookmarks; partial"
+    },
+    {
+      "path": "Apps > Mail > Bcc Self/Ask Before Deleting",
+      "status": "functional training model"
     }
   ],
   "reference": "RESEARCH_SOURCES.md"

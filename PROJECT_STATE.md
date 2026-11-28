@@ -14,3 +14,6 @@ No actual Apple OS, native apps, biometric hardware, real cloud/network/payments
 - Post-swipe click guard, enlarged edge target, lock screen battery/status and notification preview, zero-battery wake safeguard. Cross-device Messages and per-app notification controls. Safari Personal/Work/Private tabs and bookmark lists, private tabs clear at reload. Mail Bcc self and trash confirmation.
 - Existing regression: 54 engine assertions passed; 6 shell engine assertions passed; 8 synthetic DOM assertions passed. Four additional engine assertions passed. Expanded interaction checks: Expanded synthetic test did not pass; existing test retained.
 - Still no actual browser/physical-device test. Flashlight and volume are virtual preferences; no actual DSP or torch. Lock screen camera is training only, not real OS security. Safari history is not separated by profile. No exact visual claim. All EDD gaps remain tracked.
+
+## Final verification for 0.3.1
+16 synthetic DOM assertions passed. 10 shell engine assertions passed. All synthetic tests now pass with scoped iPad settings selectors. Real Chromium test harness and GitHub Actions workflow added; actual run not yet verified. Physical comparisons are outstanding. No compiler is required for users.
