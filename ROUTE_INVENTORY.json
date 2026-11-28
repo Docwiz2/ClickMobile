@@ -1,5 +1,5 @@
 {
-  "version": "0.7.5",
+  "version": "0.7.6",
   "scope": "Source-derived route labels only; not verified Apple menus",
   "routes": [
     {
@@ -316,7 +316,9 @@
     },
     {
       "label": "Notes",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "stable record IDs, functional local/sync subset, native parity incomplete",
+      "test": "tests/records.test.cjs",
+      "device": "phone and tablet, same fictional account for sync"
     },
     {
       "label": "Notifications",
@@ -378,7 +380,9 @@
     },
     {
       "label": "Reminders",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "stable record IDs, functional local/sync subset, native parity incomplete",
+      "test": "tests/records.test.cjs",
+      "device": "phone and tablet, same fictional account for sync"
     },
     {
       "label": "Reset Network Settings",
@@ -540,7 +544,9 @@
     },
     {
       "label": "iCloud",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "stable record IDs, functional local/sync subset, native parity incomplete",
+      "test": "tests/records.test.cjs",
+      "device": "phone and tablet, same fictional account for sync"
     },
     {
       "label": "iCloud Backup",
