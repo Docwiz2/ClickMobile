@@ -38,3 +38,40 @@
 .flowPath{color:var(--ios-text);font-size:13px;line-height:1.5;overflow-wrap:anywhere}.flowLabel{font-size:12px;color:var(--ios-muted,#a4a9b7);margin:6px 0}.flowMock,.flowSuccess{padding:14px;border-radius:22px;background:var(--ios-card);border:1px solid var(--ios-line);margin:12px 0;overflow:hidden}.flowMock h2,.flowSuccess h2{font-size:23px;letter-spacing:-.5px;margin:7px 0 13px}.flowMock .row{border-radius:12px;white-space:normal;min-height:48px}.flowSuccess{border-color:#499c70}.externalDesk{padding:8px;border:2px solid #6a829e;background:#16233e;border-radius:10px;flex:none;max-height:26%;overflow:auto}.externalDesk button{font-size:11px;margin:4px}.screen .content{scroll-behavior:smooth}.screen.reduceMotion .content{scroll-behavior:auto}.flowMock .row:focus-visible,.virtualKeyboard button:focus-visible{outline:2px solid #65b1ff;outline-offset:-2px}
 
 .thermalWarning{background:#080808;color:white;text-align:center}.thermalIcon{font-size:50px;color:#ff554d;border:3px solid #ff554d;border-radius:50%;width:72px;height:72px;line-height:65px;margin:auto}.photoEdit .filePreview{max-height:230px;object-fit:contain}.flowPreview{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;min-height:90px;padding:12px;border-radius:17px;background:#17283d;color:#eaf2ff;margin-bottom:12px;text-align:center}.flowGlyph{font-size:32px;line-height:1.1;color:#8ac9ff}.previewAccessories{background:#24272d}.previewCamera{background:#202020}.previewFaceTime{background:#153d34}.previewEnterprise{background:#193f65}.previewRecovery{background:#30333b}.previewHardware{background:#3c2925}.previewHardware .flowGlyph{color:#ff9f70}
+
+/* M21 cross-device host layout. The virtual device model retains its aspect ratio. */
+:root{--host-gutter:clamp(10px,2vw,28px)}
+body{min-width:0;overflow-wrap:anywhere}
+.top{padding-left:max(var(--host-gutter),env(safe-area-inset-left,0px));padding-right:max(var(--host-gutter),env(safe-area-inset-right,0px))}
+.workspace{padding-left:max(var(--host-gutter),env(safe-area-inset-left,0px));padding-right:max(var(--host-gutter),env(safe-area-inset-right,0px))}
+.stage,.panel,.screen,.content,.settingsSplit,.settingsSplit>.ios{min-width:0}
+.device{display:grid;grid-template-rows:minmax(0,1fr);flex:none}
+.device .screen{height:auto;min-height:0}
+.deviceTools{max-width:100%}
+.tvHint{display:none}
+@media(max-width:900px){.workspace{display:flex;flex-direction:column;gap:14px;padding-top:12px}.stage{order:-1;width:100%}.panel{width:100%}.top{justify-content:center}.top nav{width:100%}.top nav button,.deviceTools button{min-height:44px;flex:0 1 auto}.device.phonePro,.deviceOnly .device.phonePro{width:min(100%,410px)}.device.phoneMax,.deviceOnly .device.phoneMax{width:min(100%,440px)}.device.tablet11,.deviceOnly .device.tablet11{width:min(100%,850px)}.device.tablet13,.deviceOnly .device.tablet13{width:min(100%,950px)}.device.landscape.phonePro,.deviceOnly .device.landscape.phonePro{width:min(100%,900px)}.device.landscape.phoneMax,.deviceOnly .device.landscape.phoneMax{width:min(100%,950px)}.device.landscape.tablet11,.deviceOnly .device.landscape.tablet11{width:min(100%,1050px)}.device.landscape.tablet13,.deviceOnly .device.landscape.tablet13{width:min(100%,1150px)}}
+@media(max-width:520px){.top{padding-top:max(10px,env(safe-area-inset-top,0px));gap:8px}.brand strong{font-size:20px}.top nav{gap:5px}.top nav button,.deviceTools button{padding:7px 10px;font-size:12px}.device{border-width:3px;padding:3px;border-radius:36px}.device .screen{border-radius:28px}.device.tablet,.device.landscape{border-radius:20px;padding:4px;border-width:4px}.device.tablet .screen,.device.landscape .screen{border-radius:12px}.tablet .appgrid,.landscape .appgrid{grid-template-columns:repeat(4,minmax(0,1fr))}.device.tablet .settingsSplit{grid-template-columns:1fr}.device.tablet .settingsSplit .sidebar{display:none}.device.tablet .windowDesk{min-height:320px}.device .ios input,.device .ios textarea,.device .ios select{font-size:16px}.device .status{padding-inline:12px}.device .ios{padding-inline:10px}.device .widget{padding:9px}.device .widget strong{font-size:20px}.device .keyRow button{font-size:13px}.adminOverlay{inset:8px;padding:12px}.panel{padding:14px}footer{padding-bottom:max(22px,env(safe-area-inset-bottom,0px))}}
+@media (orientation:landscape) and (max-height:520px) and (max-width:1000px){.device.landscape.phonePro,.deviceOnly .device.landscape.phonePro,.device.landscape.phoneMax,.deviceOnly .device.landscape.phoneMax{width:min(100%,calc(100vh * 1.85))}.device.landscape.tablet11,.deviceOnly .device.landscape.tablet11,.device.landscape.tablet13,.deviceOnly .device.landscape.tablet13{width:min(100%,calc(100vh * 1.2))}}
+/* TV is an explicit host viewing mode, not a third simulated Apple device. */
+.tvMode{padding:2vh 2vw}
+.tvMode .tvHint{display:block;text-align:center;font-size:clamp(14px,1.3vw,25px);color:#c3d6ef;margin:8px auto;max-width:90%}
+.tvMode .workspace{max-width:none;grid-template-columns:minmax(0,1fr) minmax(0,2.5fr) minmax(0,1fr);gap:clamp(12px,2vw,36px)}
+.tvMode .top button,.tvMode .deviceTools button,.tvMode .panel button,.tvMode .panel a{min-height:48px;font-size:clamp(15px,1.15vw,24px)}
+.tvMode .panel h1,.tvMode .panel h2{font-size:clamp(19px,1.6vw,32px)}
+.tvMode .panel p,.tvMode .statline{font-size:clamp(13px,1vw,22px)}
+.tvMode .device.phonePro,.tvMode .device.phoneMax{width:min(100%,43vh)}
+.tvMode .device.tablet11,.tvMode .device.tablet13{width:min(100%,65vh)}
+.tvMode .device.landscape.phonePro,.tvMode .device.landscape.phoneMax{width:min(100%,165vh)}
+.tvMode .device.landscape.tablet11,.tvMode .device.landscape.tablet13{width:min(100%,120vh)}
+.tvMode .device .row,.tvMode .device .primary{min-height:48px;font-size:clamp(14px,1.04vw,25px)}
+.tvMode .device .detail,.tvMode .device .ios p{font-size:clamp(12px,.9vw,21px)}
+.tvMode .device .appbutton{font-size:clamp(11px,.8vw,20px)}
+.tvMode .device .appicon{width:min(100%,clamp(52px,4vw,120px))}
+.tvMode .device .keyRow button{min-height:40px;font-size:clamp(15px,1vw,24px)}
+.tvMode :focus{outline:3px solid #9bdeff!important;outline-offset:2px!important;scroll-margin:8px}
+.tvMode .ios :focus{outline-offset:-3px!important}
+.tvMode .homebar:focus{outline-offset:5px!important}
+.tvMode.deviceOnly .workspace{display:flex}
+@media(max-width:900px){.tvMode .workspace{display:flex;flex-direction:column}.tvMode .device.phonePro,.tvMode .device.phoneMax{width:min(100%,440px)}.tvMode .device.tablet11,.tvMode .device.tablet13{width:min(100%,950px)}.tvMode .device.landscape{width:100%}}
+/* A cached home surface is removed from the DOM when inactive; no global GPU layer promotion. */
+@media (prefers-reduced-motion:reduce){.tvMode *{scroll-behavior:auto!important}}
