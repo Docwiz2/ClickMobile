@@ -79,3 +79,40 @@ body{min-width:0;overflow-wrap:anywhere}
 /* Keep the large host-only training panels outside the rendering path until near the viewport. */
 @supports(content-visibility:auto){@media(max-width:900px){.panel.academy,.panel.inspector{content-visibility:auto;contain-intrinsic-size:auto 480px}}}
 @media(max-width:520px){.tvMode .top nav button{min-width:44px}.device.tablet .windowDesk{min-height:320px}.screen .virtualKeyboard{max-height:70%;overflow:auto}}
+
+/* Home pages retain a pinned dock, with scrollable overflow only for constrained host screens. */
+.home{height:100%;min-height:0;overflow:hidden;padding-bottom:22px}
+.homePageBody{flex:1 1 auto;min-height:0;overflow:auto;overscroll-behavior:contain;scrollbar-width:none;touch-action:pan-y}
+.homePageBody::-webkit-scrollbar{display:none}
+.homePageControls{flex:none;display:flex;align-items:center;justify-content:center;gap:5px;flex-wrap:wrap;margin:4px 0}
+.homePageControls .homeSearch{margin:0;padding:5px 10px;font-size:10px;white-space:nowrap}
+.homeArrow{background:#ffffff20;border:1px solid #ffffff35;color:#fff;padding:2px 9px;border-radius:12px;min-width:25px}
+.homeArrow:disabled{opacity:.4}
+.pageCount{font-size:11px;color:#eef3ff;white-space:nowrap}
+.home>.dock{flex:none;margin:0;padding:9px 8px 7px}
+.homePageBody>.homeSearch{display:block}
+.device.landscape .homewidgets{margin-bottom:6px}.device.landscape .widget{min-height:48px}.device.landscape .home{padding-top:7px;padding-bottom:17px}
+@media(max-width:520px){.home{padding:9px 8px 18px}.homePageControls{gap:3px}.homePageControls .homeSearch{padding:4px 7px}.home>.dock{padding:5px}.homePageBody .appgrid{gap:10px 4px}}
+.settingsCategories .row>span:first-child{display:flex;align-items:center;gap:9px}
+.settingsCategories .row>span:first-child::before{content:"";width:27px;height:27px;flex:none;border-radius:7px;background:#808794;box-shadow:inset 0 1px 1px #ffffff38;display:grid;place-items:center;color:white;font-size:16px;font-weight:650}
+.settingsCategories [data-category="Apple Account"]>span:first-child::before{content:"◉";background:#7a879d}
+.settingsCategories [data-category="Airplane Mode"]>span:first-child::before{content:"✈";background:#ec8d32}
+.settingsCategories [data-category="Wi-Fi"]>span:first-child::before{content:"";background:#2087ee url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cg fill='none' stroke='white' stroke-width='2.4' stroke-linecap='round'%3E%3Cpath d='M5 12Q16 2 27 12M9 17Q16 10 23 17M13 22Q16 19 19 22'/%3E%3C/g%3E%3Ccircle cx='16' cy='26' r='1.8' fill='white'/%3E%3C/svg%3E") center/25px no-repeat}
+.settingsCategories [data-category="Bluetooth"]>span:first-child::before{background:#2087ee url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 4V28L23 21L9 10M16 4L23 11L9 22' fill='none' stroke='white' stroke-width='2.5' stroke-linejoin='round'/%3E%3C/svg%3E") center/25px no-repeat}
+.settingsCategories [data-category="Cellular"]>span:first-child::before{content:"▂▄▆";font-size:11px;background:#2ab859}
+.settingsCategories [data-category="Personal Hotspot"]>span:first-child::before{content:"∞";background:#2ab859}
+.settingsCategories [data-category="Battery"]>span:first-child::before{content:"▰";background:#2ab859}
+.settingsCategories [data-category="General"]>span:first-child::before{content:"⚙"}
+.settingsCategories [data-category="Accessibility"]>span:first-child::before{content:"◎";background:#1b7ada}
+.settingsCategories [data-category="Appearance"]>span:first-child::before{content:"◐";background:#367cce}
+.settingsCategories [data-category="Display & Brightness"]>span:first-child::before{content:"☀";background:#2487e7}
+.settingsCategories [data-category="Home Screen & App Library"]>span:first-child::before{content:"▦";background:#2592e9}
+.settingsCategories [data-category="Wallpaper"]>span:first-child::before{content:"◈";background:#50a6b7}
+.settingsCategories [data-category="Notifications"]>span:first-child::before{content:"◉";background:#eb4950}
+.settingsCategories [data-category="Sounds & Haptics"]>span:first-child::before{content:"♫";background:#e4535a}
+.settingsCategories [data-category="Focus"]>span:first-child::before{content:"☾";background:#7659cc}
+.settingsCategories [data-category="Screen Time"]>span:first-child::before{content:"◷";background:#7659cc}
+.settingsCategories [data-category="Face ID & Passcode"]>span:first-child::before{content:"▣";background:#27b55b}
+.settingsCategories [data-category="Privacy & Security"]>span:first-child::before{content:"✋";background:#2784ea}
+.settingsCategories [data-category="Wallet & Apple Pay"]>span:first-child::before{content:"▤";background:#34363a}
+.settingsCategories [data-category="Apps"]>span:first-child::before{content:"▦";background:#3585dd}

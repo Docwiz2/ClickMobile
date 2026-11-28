@@ -40,3 +40,6 @@ Unchanged status/clock/island values and stable inspector/academy panels avoid r
 65 synthetic DOM assertions passed; 8 storage migration schema assertions passed. Version-coherent offline shell, scope exclusions, cross-tab conflict detection, transactional revision check candidate, keyboard focus and deferred mobile side panels. Browser and physical acceptance pending.
 
 Browser run 46139437852: 13 smoke + 126 viewport assertions passed; screenshot artifacts generated. Storage fixture PENDING, runner replaced with real-time CDP; rerun required. 586 deterministic assertions passed across engine/synthetic and mocked service-worker checks.
+
+## 0.7.3 visual and performance refinement
+68 synthetic DOM assertions passed. Actual screenshot audit drives pinned dock, paged Home and Settings icon refinements; exact viewport bounds and real-time performance sampling configured. CI source ZIP artifact added. Browser acceptance required before merge.
