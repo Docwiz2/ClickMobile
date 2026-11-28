@@ -35,3 +35,6 @@ Unchanged status/clock/island values and stable inspector/academy panels avoid r
 
 ## 0.7.1 corrective iteration
 63 synthetic DOM assertions passed; 13 responsive navigation and home-cache assertions passed; 8 storage migration schema assertions passed. TV focus fixes, exact viewport fixture sizing, stale long-press cancellation and isolated IndexedDB candidate. Native browser and physical measurements remain unconfirmed. No production migration.
+
+## 0.7.2 release-consistency and conflict hardening
+65 synthetic DOM assertions passed; 8 storage migration schema assertions passed. Version-coherent offline shell, scope exclusions, cross-tab conflict detection, transactional revision check candidate, keyboard focus and deferred mobile side panels. Browser and physical acceptance pending.

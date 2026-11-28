@@ -48,3 +48,5 @@ Performance foundation: change-detected status/side panels, icon cache and opt-i
 0.7.0 M21-R cross-device layout and remote interaction implemented; physical/browser and performance acceptance remain open.
 
 0.7.1 TV focus and storage candidate; production IndexedDB and visual/performance acceptance remain open.
+
+0.7.2 storage conflict, cache coherence and browser validation workflow hardened. No claim of actual browser certification or complete Apple fidelity.

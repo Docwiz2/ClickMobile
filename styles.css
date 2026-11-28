@@ -75,3 +75,7 @@ body{min-width:0;overflow-wrap:anywhere}
 @media(max-width:900px){.tvMode .workspace{display:flex;flex-direction:column}.tvMode .device.phonePro,.tvMode .device.phoneMax{width:min(100%,440px)}.tvMode .device.tablet11,.tvMode .device.tablet13{width:min(100%,950px)}.tvMode .device.landscape{width:100%}}
 /* A cached home surface is removed from the DOM when inactive; no global GPU layer promotion. */
 @media (prefers-reduced-motion:reduce){.tvMode *{scroll-behavior:auto!important}}
+
+/* Keep the large host-only training panels outside the rendering path until near the viewport. */
+@supports(content-visibility:auto){@media(max-width:900px){.panel.academy,.panel.inspector{content-visibility:auto;contain-intrinsic-size:auto 480px}}}
+@media(max-width:520px){.tvMode .top nav button{min-width:44px}.device.tablet .windowDesk{min-height:320px}.screen .virtualKeyboard{max-height:70%;overflow:auto}}
