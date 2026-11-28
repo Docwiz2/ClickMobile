@@ -1,624 +1,1026 @@
 {
-  "version": "0.7.6",
+  "version": "0.7.7",
   "scope": "Source-derived route labels only; not verified Apple menus",
   "routes": [
     {
       "label": "About",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Accessibility",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Accessories & Hardware",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Add Account",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Add VPN Configuration",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Admin Lab",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "AirPods",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Alarms",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "App Permissions",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "App Store",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Appearance",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Apple Account",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Apps",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Assistive Menu",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Authenticator",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Background App Refresh",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Battery",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Battery Health",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Bluetooth",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Books",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Calculator",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Calendar",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Call",
       "status": "expanded functional training subset; not full native parity",
       "device": "phone and tablet; installed apps and permissions apply",
-      "test": "tests/depth.test.cjs (engine subset)"
+      "test": "tests/depth.test.cjs (engine subset)",
+      "fidelity": "unrated",
+      "acceptance": "tests/depth.test.cjs (engine subset)"
     },
     {
       "label": "Camera",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Camera Settings",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Cellular",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Cellular Data Options",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Charging",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Clock",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Company Portal",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Compass",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Compose",
       "status": "expanded functional training subset; not full native parity",
       "device": "phone and tablet; installed apps and permissions apply",
-      "test": "tests/depth.test.cjs (engine subset)"
+      "test": "tests/depth.test.cjs (engine subset)",
+      "fidelity": "unrated",
+      "acceptance": "tests/depth.test.cjs (engine subset)"
     },
     {
       "label": "Configure DNS",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Configure IP",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Configure Proxy",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Contacts",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Date & Time",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Device Storage",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Display & Brightness",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Draft Mail",
       "status": "expanded functional training subset; not full native parity",
       "device": "phone and tablet; installed apps and permissions apply",
-      "test": "tests/depth.test.cjs (engine subset)"
+      "test": "tests/depth.test.cjs (engine subset)",
+      "fidelity": "unrated",
+      "acceptance": "tests/depth.test.cjs (engine subset)"
     },
     {
       "label": "Enterprise Authentication",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Face Enrollment",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Face ID & Passcode",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "FaceTime",
       "status": "expanded functional training subset; not full native parity",
       "device": "phone and tablet; installed apps and permissions apply",
-      "test": "tests/depth.test.cjs (engine subset)"
+      "test": "tests/depth.test.cjs (engine subset)",
+      "fidelity": "unrated",
+      "acceptance": "tests/depth.test.cjs (engine subset)"
     },
     {
       "label": "FaceTime Settings",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Files",
       "status": "expanded functional training subset; not full native parity",
       "device": "phone and tablet; installed apps and permissions apply",
-      "test": "tests/depth.test.cjs (engine subset)"
+      "test": "tests/depth.test.cjs (engine subset)",
+      "fidelity": "unrated",
+      "acceptance": "tests/depth.test.cjs (engine subset)"
     },
     {
       "label": "Find My",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Fitness",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Focus",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Freeform",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Games",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "General",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Health",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Home",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Home Screen & App Library",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "IPv6 Diagnostics",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Inbox",
       "status": "expanded functional training subset; not full native parity",
       "device": "phone and tablet; installed apps and permissions apply",
-      "test": "tests/depth.test.cjs (engine subset)"
+      "test": "tests/depth.test.cjs (engine subset)",
+      "fidelity": "unrated",
+      "acceptance": "tests/depth.test.cjs (engine subset)"
     },
     {
       "label": "Journal",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Keyboard",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Language & Region",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Liquid Glass",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Magnifier",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Mail",
       "status": "expanded functional training subset; not full native parity",
       "device": "phone and tablet; installed apps and permissions apply",
-      "test": "tests/depth.test.cjs (engine subset)"
+      "test": "tests/depth.test.cjs (engine subset)",
+      "fidelity": "unrated",
+      "acceptance": "tests/depth.test.cjs (engine subset)"
     },
     {
       "label": "Mail Accounts",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Mail Message",
       "status": "expanded functional training subset; not full native parity",
       "device": "phone and tablet; installed apps and permissions apply",
-      "test": "tests/depth.test.cjs (engine subset)"
+      "test": "tests/depth.test.cjs (engine subset)",
+      "fidelity": "unrated",
+      "acceptance": "tests/depth.test.cjs (engine subset)"
     },
     {
       "label": "Mail Settings",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Management Profile",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Maps",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Measure",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Messages",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Multitasking & Gestures",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Music",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Network Details",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "News",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Notes",
       "status": "stable record IDs, functional local/sync subset, native parity incomplete",
       "test": "tests/records.test.cjs",
-      "device": "phone and tablet, same fictional account for sync"
+      "device": "phone and tablet, same fictional account for sync",
+      "fidelity": "unrated",
+      "acceptance": "tests/records.test.cjs"
     },
     {
       "label": "Notifications",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "OneDrive",
       "status": "expanded functional training subset; not full native parity",
       "device": "phone and tablet; installed apps and permissions apply",
-      "test": "tests/depth.test.cjs (engine subset)"
+      "test": "tests/depth.test.cjs (engine subset)",
+      "fidelity": "unrated",
+      "acceptance": "tests/depth.test.cjs (engine subset)"
     },
     {
       "label": "Outlook",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Passcode",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Passwords",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Personal Hotspot",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Phone",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Photo Booth",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Photos",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Podcasts",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Preview",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Privacy & Security",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Profile Details",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Recovery Training",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Reminders",
       "status": "stable record IDs, functional local/sync subset, native parity incomplete",
       "test": "tests/records.test.cjs",
-      "device": "phone and tablet, same fictional account for sync"
+      "device": "phone and tablet, same fictional account for sync",
+      "fidelity": "unrated",
+      "acceptance": "tests/records.test.cjs"
     },
     {
       "label": "Reset Network Settings",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "SIMs",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Safari",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Safari Bookmarks",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Safari Profiles",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Safari Settings",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Safari Tabs",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Screen Time",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Sent Mail",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Settings",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Setup Assistant",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Shortcuts",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Software Update",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Sounds & Haptics",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Stocks",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Stopwatch",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "TV",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Teams",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Text Size",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Timer",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Tips",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Touch Accessibility",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Training Certificates",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Training Workflows",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Transfer or Reset",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Translate",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Trash Mail",
       "status": "expanded functional training subset; not full native parity",
       "device": "phone and tablet; installed apps and permissions apply",
-      "test": "tests/depth.test.cjs (engine subset)"
+      "test": "tests/depth.test.cjs (engine subset)",
+      "fidelity": "unrated",
+      "acceptance": "tests/depth.test.cjs (engine subset)"
     },
     {
       "label": "VPN",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "VPN & Device Management",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Video Studio",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Voice Memos",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Wallet",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Wallet & Apple Pay",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Wallpaper",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Watch",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Weather",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Welcome",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Wi-Fi",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "World Clock",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "iCloud",
       "status": "stable record IDs, functional local/sync subset, native parity incomplete",
       "test": "tests/records.test.cjs",
-      "device": "phone and tablet, same fictional account for sync"
+      "device": "phone and tablet, same fictional account for sync",
+      "fidelity": "unrated",
+      "acceptance": "tests/records.test.cjs"
     },
     {
       "label": "iCloud Backup",
-      "status": "implemented route label; individual fidelity and coverage not yet rated"
+      "status": "implemented route label; individual fidelity and coverage not yet rated",
+      "fidelity": "unrated",
+      "acceptance": "individual acceptance evidence missing",
+      "device": "not independently verified"
     },
     {
       "label": "Unread Mail",
       "status": "functional account-group filtered mailbox",
       "reference": "https://support.apple.com/guide/iphone/search-for-email-iphb2eab8035/ios",
-      "test": "tests/depth.test.cjs"
+      "test": "tests/depth.test.cjs",
+      "fidelity": "unrated",
+      "acceptance": "tests/depth.test.cjs",
+      "device": "not independently verified"
     },
     {
       "label": "Flagged Mail",
       "status": "functional account-group filtered mailbox",
       "reference": "https://support.apple.com/guide/iphone/search-for-email-iphb2eab8035/ios",
-      "test": "tests/depth.test.cjs"
+      "test": "tests/depth.test.cjs",
+      "fidelity": "unrated",
+      "acceptance": "tests/depth.test.cjs",
+      "device": "not independently verified"
     },
     {
       "label": "Action Button",
       "status": "functional preference or explicitly labeled guided outcome subset",
       "reference": "https://support.apple.com/en-mide/guide/iphone/iph079e1fe9d/27/ios/27",
       "device": "phone only",
-      "test": "individual browser acceptance pending"
+      "test": "individual browser acceptance pending",
+      "fidelity": "unrated",
+      "acceptance": "individual browser acceptance pending"
     },
     {
       "label": "Apple Pencil",
       "status": "functional preference or explicitly labeled guided outcome subset",
       "reference": "https://support.apple.com/en-mide/guide/iphone/iph079e1fe9d/27/ios/27",
       "device": "tablet only",
-      "test": "individual browser acceptance pending"
+      "test": "individual browser acceptance pending",
+      "fidelity": "unrated",
+      "acceptance": "individual browser acceptance pending"
     },
     {
       "label": "Control Center Settings",
       "status": "functional preference or explicitly labeled guided outcome subset",
       "reference": "https://support.apple.com/en-mide/guide/iphone/iph079e1fe9d/27/ios/27",
       "device": "phone and tablet",
-      "test": "individual browser acceptance pending"
+      "test": "individual browser acceptance pending",
+      "fidelity": "unrated",
+      "acceptance": "individual browser acceptance pending"
     },
     {
       "label": "Search Settings",
       "status": "functional preference or explicitly labeled guided outcome subset",
       "reference": "https://support.apple.com/en-mide/guide/iphone/iph079e1fe9d/27/ios/27",
       "device": "phone and tablet",
-      "test": "individual browser acceptance pending"
+      "test": "individual browser acceptance pending",
+      "fidelity": "unrated",
+      "acceptance": "individual browser acceptance pending"
     },
     {
       "label": "Siri",
       "status": "functional preference or explicitly labeled guided outcome subset",
       "reference": "https://support.apple.com/en-mide/guide/iphone/iph079e1fe9d/27/ios/27",
       "device": "phone and tablet",
-      "test": "individual browser acceptance pending"
+      "test": "individual browser acceptance pending",
+      "fidelity": "unrated",
+      "acceptance": "individual browser acceptance pending"
     },
     {
       "label": "StandBy",
       "status": "functional preference or explicitly labeled guided outcome subset",
       "reference": "https://support.apple.com/en-mide/guide/iphone/iph079e1fe9d/27/ios/27",
       "device": "phone only",
-      "test": "individual browser acceptance pending"
+      "test": "individual browser acceptance pending",
+      "fidelity": "unrated",
+      "acceptance": "individual browser acceptance pending"
     },
     {
       "label": "Emergency SOS",
       "status": "functional preference or explicitly labeled guided outcome subset",
       "reference": "https://support.apple.com/en-mide/guide/iphone/iph079e1fe9d/27/ios/27",
       "device": "phone only",
-      "test": "individual browser acceptance pending"
+      "test": "individual browser acceptance pending",
+      "fidelity": "unrated",
+      "acceptance": "individual browser acceptance pending"
     },
     {
       "label": "Game Center",
       "status": "functional preference or explicitly labeled guided outcome subset",
       "reference": "https://support.apple.com/en-mide/guide/iphone/iph079e1fe9d/27/ios/27",
       "device": "phone and tablet",
-      "test": "individual browser acceptance pending"
+      "test": "individual browser acceptance pending",
+      "fidelity": "unrated",
+      "acceptance": "individual browser acceptance pending"
     }
   ]
 }

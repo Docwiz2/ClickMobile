@@ -43,6 +43,7 @@ jobs:
           node tests/storage-candidate.test.cjs
           node tests/depth.test.cjs
           node tests/records.test.cjs
+          node tests/reliability.test.cjs
           node tests/service-worker.test.cjs
           node tests/dom-smoke.test.cjs
       - name: Real Chromium browser smoke test

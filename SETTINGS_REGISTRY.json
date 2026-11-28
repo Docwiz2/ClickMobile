@@ -1,0 +1,430 @@
+{
+  "version": "0.7.7",
+  "scope": "Runtime menu and search registry, not exhaustive Apple settings or control schemas",
+  "entries": [
+    {
+      "label": "Wi-Fi",
+      "route": "Wi-Fi",
+      "path": "Settings",
+      "menu": true,
+      "device": "both",
+      "status": "implemented route; individual fidelity not certified"
+    },
+    {
+      "label": "Bluetooth",
+      "route": "Bluetooth",
+      "path": "Settings",
+      "menu": true,
+      "device": "both",
+      "status": "implemented route; individual fidelity not certified"
+    },
+    {
+      "label": "Cellular",
+      "route": "Cellular",
+      "path": "Settings",
+      "menu": true,
+      "device": "phone",
+      "status": "implemented route; individual fidelity not certified"
+    },
+    {
+      "label": "Personal Hotspot",
+      "route": "Personal Hotspot",
+      "path": "Settings",
+      "menu": true,
+      "device": "phone",
+      "status": "implemented route; individual fidelity not certified"
+    },
+    {
+      "label": "Battery",
+      "route": "Battery",
+      "path": "Settings",
+      "menu": true,
+      "device": "both",
+      "status": "implemented route; individual fidelity not certified"
+    },
+    {
+      "label": "General",
+      "route": "General",
+      "path": "Settings",
+      "menu": true,
+      "device": "both",
+      "status": "implemented route; individual fidelity not certified"
+    },
+    {
+      "label": "Accessibility",
+      "route": "Accessibility",
+      "path": "Settings",
+      "menu": true,
+      "device": "both",
+      "status": "implemented route; individual fidelity not certified"
+    },
+    {
+      "label": "Action Button",
+      "route": "Action Button",
+      "path": "Settings",
+      "menu": true,
+      "device": "phone",
+      "status": "implemented route; individual fidelity not certified"
+    },
+    {
+      "label": "Appearance",
+      "route": "Appearance",
+      "path": "Settings",
+      "menu": true,
+      "device": "both",
+      "status": "implemented route; individual fidelity not certified"
+    },
+    {
+      "label": "Camera",
+      "route": "Camera Settings",
+      "path": "Settings",
+      "menu": true,
+      "device": "both",
+      "status": "implemented route; individual fidelity not certified"
+    },
+    {
+      "label": "Control Center",
+      "route": "Control Center Settings",
+      "path": "Settings",
+      "menu": true,
+      "device": "both",
+      "status": "implemented route; individual fidelity not certified"
+    },
+    {
+      "label": "Display & Brightness",
+      "route": "Display & Brightness",
+      "path": "Settings",
+      "menu": true,
+      "device": "both",
+      "status": "implemented route; individual fidelity not certified"
+    },
+    {
+      "label": "Home Screen & App Library",
+      "route": "Home Screen & App Library",
+      "path": "Settings",
+      "menu": true,
+      "device": "both",
+      "status": "implemented route; individual fidelity not certified"
+    },
+    {
+      "label": "Search",
+      "route": "Search Settings",
+      "path": "Settings",
+      "menu": true,
+      "device": "both",
+      "status": "implemented route; individual fidelity not certified"
+    },
+    {
+      "label": "Siri",
+      "route": "Siri",
+      "path": "Settings",
+      "menu": true,
+      "device": "both",
+      "status": "implemented route; individual fidelity not certified"
+    },
+    {
+      "label": "StandBy",
+      "route": "StandBy",
+      "path": "Settings",
+      "menu": true,
+      "device": "phone",
+      "status": "implemented route; individual fidelity not certified"
+    },
+    {
+      "label": "Wallpaper",
+      "route": "Wallpaper",
+      "path": "Settings",
+      "menu": true,
+      "device": "both",
+      "status": "implemented route; individual fidelity not certified"
+    },
+    {
+      "label": "Notifications",
+      "route": "Notifications",
+      "path": "Settings",
+      "menu": true,
+      "device": "both",
+      "status": "implemented route; individual fidelity not certified"
+    },
+    {
+      "label": "Sounds & Haptics",
+      "route": "Sounds & Haptics",
+      "path": "Settings",
+      "menu": true,
+      "device": "both",
+      "status": "implemented route; individual fidelity not certified"
+    },
+    {
+      "label": "Focus",
+      "route": "Focus",
+      "path": "Settings",
+      "menu": true,
+      "device": "both",
+      "status": "implemented route; individual fidelity not certified"
+    },
+    {
+      "label": "Screen Time",
+      "route": "Screen Time",
+      "path": "Settings",
+      "menu": true,
+      "device": "both",
+      "status": "implemented route; individual fidelity not certified"
+    },
+    {
+      "label": "Face ID & Passcode",
+      "route": "Face ID & Passcode",
+      "path": "Settings",
+      "menu": true,
+      "device": "both",
+      "status": "implemented route; individual fidelity not certified"
+    },
+    {
+      "label": "Emergency SOS",
+      "route": "Emergency SOS",
+      "path": "Settings",
+      "menu": true,
+      "device": "phone",
+      "status": "implemented route; individual fidelity not certified"
+    },
+    {
+      "label": "Privacy & Security",
+      "route": "Privacy & Security",
+      "path": "Settings",
+      "menu": true,
+      "device": "both",
+      "status": "implemented route; individual fidelity not certified"
+    },
+    {
+      "label": "Game Center",
+      "route": "Game Center",
+      "path": "Settings",
+      "menu": true,
+      "device": "both",
+      "status": "implemented route; individual fidelity not certified"
+    },
+    {
+      "label": "iCloud",
+      "route": "iCloud",
+      "path": "Settings",
+      "menu": true,
+      "device": "both",
+      "status": "implemented route; individual fidelity not certified"
+    },
+    {
+      "label": "Wallet & Apple Pay",
+      "route": "Wallet & Apple Pay",
+      "path": "Settings",
+      "menu": true,
+      "device": "both",
+      "status": "implemented route; individual fidelity not certified"
+    },
+    {
+      "label": "Apps",
+      "route": "Apps",
+      "path": "Settings",
+      "menu": true,
+      "device": "both",
+      "status": "implemented route; individual fidelity not certified"
+    },
+    {
+      "label": "Multitasking & Gestures",
+      "route": "Multitasking & Gestures",
+      "path": "Settings",
+      "menu": true,
+      "device": "tablet",
+      "status": "implemented route; individual fidelity not certified"
+    },
+    {
+      "label": "Apple Pencil",
+      "route": "Apple Pencil",
+      "path": "Settings",
+      "menu": true,
+      "device": "tablet",
+      "status": "implemented route; individual fidelity not certified"
+    },
+    {
+      "label": "VPN",
+      "route": "VPN",
+      "path": "General › VPN & Device Management",
+      "menu": false,
+      "device": "both",
+      "status": "implemented search entry; fidelity not certified"
+    },
+    {
+      "label": "VPN & Device Management",
+      "route": "VPN & Device Management",
+      "path": "General",
+      "menu": false,
+      "device": "both",
+      "status": "implemented search entry; fidelity not certified"
+    },
+    {
+      "label": "Mail",
+      "route": "Mail Settings",
+      "path": "Apps",
+      "menu": false,
+      "device": "both",
+      "status": "implemented search entry; fidelity not certified"
+    },
+    {
+      "label": "FaceTime",
+      "route": "FaceTime Settings",
+      "path": "Apps",
+      "menu": false,
+      "device": "both",
+      "status": "implemented search entry; fidelity not certified"
+    },
+    {
+      "label": "Safari",
+      "route": "Safari Settings",
+      "path": "Apps",
+      "menu": false,
+      "device": "both",
+      "status": "implemented search entry; fidelity not certified"
+    },
+    {
+      "label": "Mail Accounts",
+      "route": "Mail Accounts",
+      "path": "Apps › Mail",
+      "menu": false,
+      "device": "both",
+      "status": "implemented search entry; fidelity not certified"
+    },
+    {
+      "label": "Battery Health",
+      "route": "Battery Health",
+      "path": "Battery",
+      "menu": false,
+      "device": "both",
+      "status": "implemented search entry; fidelity not certified"
+    },
+    {
+      "label": "Charge Limit",
+      "route": "Charging",
+      "path": "Battery",
+      "menu": false,
+      "device": "both",
+      "status": "implemented search entry; fidelity not certified"
+    },
+    {
+      "label": "Network Details",
+      "route": "Network Details",
+      "path": "Wi-Fi",
+      "menu": false,
+      "device": "both",
+      "status": "implemented search entry; fidelity not certified"
+    },
+    {
+      "label": "Configure IP",
+      "route": "Configure IP",
+      "path": "Wi-Fi",
+      "menu": false,
+      "device": "both",
+      "status": "implemented search entry; fidelity not certified"
+    },
+    {
+      "label": "Configure DNS",
+      "route": "Configure DNS",
+      "path": "Wi-Fi",
+      "menu": false,
+      "device": "both",
+      "status": "implemented search entry; fidelity not certified"
+    },
+    {
+      "label": "Configure Proxy",
+      "route": "Configure Proxy",
+      "path": "Wi-Fi",
+      "menu": false,
+      "device": "both",
+      "status": "implemented search entry; fidelity not certified"
+    },
+    {
+      "label": "Date & Time",
+      "route": "Date & Time",
+      "path": "General",
+      "menu": false,
+      "device": "both",
+      "status": "implemented search entry; fidelity not certified"
+    },
+    {
+      "label": "Training Certificates",
+      "route": "Training Certificates",
+      "path": "General › VPN & Device Management",
+      "menu": false,
+      "device": "both",
+      "status": "implemented search entry; fidelity not certified"
+    },
+    {
+      "label": "Management Profile",
+      "route": "Management Profile",
+      "path": "General › VPN & Device Management",
+      "menu": false,
+      "device": "both",
+      "status": "implemented search entry; fidelity not certified"
+    },
+    {
+      "label": "AirPods",
+      "route": "AirPods",
+      "path": "Bluetooth",
+      "menu": false,
+      "device": "both",
+      "status": "implemented search entry; fidelity not certified"
+    },
+    {
+      "label": "Reset Network Settings",
+      "route": "Reset Network Settings",
+      "path": "General › Transfer or Reset",
+      "menu": false,
+      "device": "both",
+      "status": "implemented search entry; fidelity not certified"
+    },
+    {
+      "label": "iCloud Backup",
+      "route": "iCloud Backup",
+      "path": "Apple Account › iCloud",
+      "menu": false,
+      "device": "both",
+      "status": "implemented search entry; fidelity not certified"
+    },
+    {
+      "label": "Liquid Glass",
+      "route": "Liquid Glass",
+      "path": "Appearance",
+      "menu": false,
+      "device": "both",
+      "status": "implemented search entry; fidelity not certified"
+    },
+    {
+      "label": "Text Size",
+      "route": "Text Size",
+      "path": "Appearance",
+      "menu": false,
+      "device": "both",
+      "status": "implemented search entry; fidelity not certified"
+    },
+    {
+      "label": "Ringtone Volume",
+      "route": "Sounds & Haptics",
+      "path": "Sounds & Haptics",
+      "menu": false,
+      "device": "both",
+      "status": "implemented search entry; fidelity not certified"
+    },
+    {
+      "label": "Volume",
+      "route": "Sounds & Haptics",
+      "path": "Sounds & Haptics",
+      "menu": false,
+      "device": "both",
+      "status": "implemented search entry; fidelity not certified"
+    },
+    {
+      "label": "Setup Assistant",
+      "route": "Setup Assistant",
+      "path": "General › Transfer or Reset",
+      "menu": false,
+      "device": "both",
+      "status": "implemented search entry; fidelity not certified"
+    }
+  ]
+}
