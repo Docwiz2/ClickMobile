@@ -20,3 +20,5 @@ Optional transactional storage: select Try transactional storage. Copies legacy 
 Restore backup validates a local JSON training snapshot and requires confirmation before replacing both virtual devices in the active profile. Export first; original and transactional profiles are independent.
 
 Notes and Reminders use stable training record IDs with recoverable Notes deletion, local schedules and explicit same-account sync. Legacy duplicate copies may need manual cleanup; no live iCloud services.
+
+Current engineering priorities and verified limits: [CURRENT_ENGINEERING_PLAN.md](CURRENT_ENGINEERING_PLAN.md).
