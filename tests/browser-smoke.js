@@ -4,7 +4,7 @@ function run(){if(started)return;const w=frame.contentWindow,d=frame.contentDocu
 try{
 function ok(v,m){if(!v)throw Error(m);count++}
 function byId(id){const el=d.getElementById(id);if(!el)throw Error("Missing "+id);return el}
-function click(name,root=byId("content")){const els=[...root.querySelectorAll("button")];const el=els.find(e=>!e.disabled&&(e.getAttribute("aria-label")===name||e.textContent.trim()===name||e.textContent.trim().startsWith(name)));if(!el)throw Error("Button not found: "+name);el.click()}
+function click(name,root=byId("content")){const els=[...root.querySelectorAll("button")];const el=els.find(e=>!e.disabled&&(e.getAttribute("aria-label")===name||e.textContent.trim()===name||e.textContent.trim().startsWith(name)||(e.classList.contains("lab")&&e.textContent.includes(name))));if(!el)throw Error("Button not found: "+name);el.click()}
 function stored(t="phone"){return JSON.parse(w.localStorage.getItem("clickmobile-v010"))[t]}
 function home(){byId("home").click()}
 function input(v){const el=byId("content").querySelector("input");if(!el)throw Error("Missing input");el.value=v;el.dispatchEvent(new w.Event("input",{bubbles:true}))}
