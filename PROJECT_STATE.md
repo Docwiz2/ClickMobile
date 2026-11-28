@@ -38,3 +38,5 @@ Unchanged status/clock/island values and stable inspector/academy panels avoid r
 
 ## 0.7.2 release-consistency and conflict hardening
 65 synthetic DOM assertions passed; 8 storage migration schema assertions passed. Version-coherent offline shell, scope exclusions, cross-tab conflict detection, transactional revision check candidate, keyboard focus and deferred mobile side panels. Browser and physical acceptance pending.
+
+Browser run 46139437852: 13 smoke + 126 viewport assertions passed; screenshot artifacts generated. Storage fixture PENDING, runner replaced with real-time CDP; rerun required. 586 deterministic assertions passed across engine/synthetic and mocked service-worker checks.
