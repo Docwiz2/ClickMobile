@@ -1,4 +1,4 @@
-# Project state — 0.6.0
+# Project state — 0.6.1
 Policy, networking and data integrity iteration. Not a complete replica.
 - Saved per-SSID IPv4/DNS/proxy/private address configuration; forget/reset clears records. IPv6 display illustrative only.
 - Separate compliance versus app-protection requirements, license check, VPN gate, policy conflict, supervised ADE scenario, managed app assignment, selective wipe for tagged data, supervised-only Managed Lost Mode.
@@ -17,3 +17,6 @@ Four selectable model profiles using Apple published panel resolution, responsiv
 
 ## 0.6.0 guided outcome edition
 29 interactive guided sequences with correct/incorrect paths, persisted completion and device restrictions; EAP-TLS fictional trust/identity checks and certificate expiry, IPv6 diagnostic state, virtual external-display window transfer, sample predictive keyboard, persistent call controls, app entry points and separate admin workflow navigation. 351 guided workflow and network/display assertions passed; 45 synthetic DOM assertions passed. Prior tests to be rerun on committed source. Guided screens are educational approximations, not exact screenshots or complete native functionality. Physical-device comparisons, actual browser runs, full native app/settings coverage, security and performance certification remain open.
+
+## 0.6.1 outcome refinement
+Temperature warning, charging pause/resume, generated SVG photographic style and crop controls, edit preview and persistent edited photo, category-specific guided illustrations and human-readable workflow titles. 351 guided workflow and network/display assertions passed; 6 photo rendering and thermal assertions passed; 49 synthetic DOM assertions passed. Actual rendering and physical validation remain unverified. Styles and crops are original synthetic image transformations, not Apple's processing.
