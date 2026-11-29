@@ -97,6 +97,16 @@ jobs:
           for i in {1..25}; do curl -fsS http://127.0.0.1:8770/index.html >/dev/null && break; sleep 1; done
           chrome="$(command -v google-chrome || command -v chromium || command -v chromium-browser)"
           node tests/run-browser.cjs "$chrome" http://127.0.0.1:8770/tests/profile-browser.html
+      - name: Legacy storage recovery browser acceptance
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -m http.server 8775 --bind 127.0.0.1 >/tmp/clickmobile-legacy.log 2>&1 &
+          pid=$!
+          trap 'kill "$pid" 2>/dev/null || true' EXIT
+          for i in {1..25}; do curl -fsS http://127.0.0.1:8775/tests/legacy-recovery.html >/dev/null && break; sleep 1; done
+          chrome="$(command -v google-chrome || command -v chromium || command -v chromium-browser)"
+          node tests/run-browser.cjs "$chrome" http://127.0.0.1:8775/tests/legacy-recovery.html
       - name: Deep application browser acceptance
         shell: bash
         run: |

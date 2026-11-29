@@ -7,4 +7,4 @@ ok(apply("A👨‍👩‍👧‍👦",e("A👨‍👩‍👧‍👦",12,12,"",30
 ok(e("a",1,1,"😀",2).text==="","no split emoji at length limit");
 ok(e("abc",1,2,"XY",3).text==="X","selection length budget");
 ok(e("",0,0,"backspace",20).text==="backspace","literal paste is not an editing command");
-console.log(n+" rendering scheduler and geometry assertions passed");
+for(const [kind,x,y,ms,expected] of [["bottom",0,-50,100,"home"],["bottom",0,-50,500,"switcher"],["bottom",80,-40,100,""],["topRight",0,50,100,"control"],["topLeft",0,50,100,"notifications"],["left",60,0,100,"back"],["left",60,80,100,""],["topRight",0,-50,100,""],["bottom",0,-20,100,""],["bottom",0,-50,-1,""]])ok(V.edgeGesture(kind,x,y,ms)===expected,"edge direction and threshold");console.log(n+" rendering scheduler and geometry assertions passed");
