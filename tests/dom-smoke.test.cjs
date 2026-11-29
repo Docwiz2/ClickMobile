@@ -1,7 +1,7 @@
 "use strict";
 // Minimal synthetic DOM for event wiring. Does not verify rendering, CSS or real browser behavior.
 const fs=require("node:fs"),path=require("node:path"),C=require("../engine.js");
-const root=path.join(__dirname,".."),app=fs.readFileSync(path.join(root,"app.js"),"utf8"),html=fs.readFileSync(path.join(root,"index.html"),"utf8"),visual=fs.readFileSync(path.join(root,"visual.js"),"utf8");const CMVisual=new Function(visual+"\nreturn CMVisual;")();
+const root=path.join(__dirname,".."),app=fs.readFileSync(path.join(root,"app.js"),"utf8"),html=fs.readFileSync(path.join(root,"index.html"),"utf8"),visual=fs.readFileSync(path.join(root,"visual.js"),"utf8");const CMVisual=new Function(visual+"\nreturn CMVisual;")();const CMStorage=new Function(fs.readFileSync(path.join(root,"storage-candidate.js"),"utf8")+"\nreturn CMStorage;")();
 class El{
 constructor(tag="div"){this.tag=tag;this.children=[];this.listeners={};this.attrs={};this.dataset={};this.className="";this.text="";this.value="";this.hidden=false;this.disabled=false;this.classList={add:x=>this.className+=" "+x};this.style={}}
 append(...nodes){this.children.push(...nodes)}
@@ -17,7 +17,7 @@ const document={getElementById:id=>ids[id]||null,createElement:tag=>new El(tag)}
 let writeCount=0;const localStorage={getItem:k=>stored[k]||null,setItem:(k,v)=>{writeCount++;stored[k]=v}};
 const window={confirm:()=>true},navigator={},location={protocol:"http:"};let tickCallback=null;
 // Evaluate only the project's checked-in app source within the test harness, not user input.
-new Function("CM","CMVisual","document","localStorage","window","navigator","location","setInterval",app)(C,CMVisual,document,localStorage,window,navigator,location,fn=>{tickCallback=fn;return 0});
+new Function("CM","CMVisual","CMStorage","document","localStorage","window","navigator","location","setInterval",app)(C,CMVisual,CMStorage,document,localStorage,window,navigator,location,fn=>{tickCallback=fn;return 0});
 let n=0;function ok(v,m){if(!v)throw Error(m);n++}
 function all(el){return [el,...el.children.flatMap(all)]}
 function click(prefix,root=ids.content){const b=all(root).find(x=>x.tag==="button"&&!x.disabled&&(x.className==="appbutton"?x.children.at(-1)?.textContent===prefix:x.className.startsWith("lab")?x.textContent.includes(prefix):x.textContent.startsWith(prefix)));if(!b)throw Error("Not found: "+prefix+" in "+root.textContent.slice(0,500));b.click()}

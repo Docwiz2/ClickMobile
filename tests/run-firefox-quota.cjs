@@ -1,0 +1,12 @@
+"use strict";
+const fs=require("node:fs/promises"),os=require("node:os"),path=require("node:path"),http=require("node:http"),{spawn}=require("node:child_process");
+const root=path.resolve(__dirname,".."),allowed=new Set(["/tests/firefox-quota.html","/tests/firefox-quota.js","/engine.js","/storage-candidate.js"]);
+async function main(){const exe=process.argv[2];if(!exe)throw Error("Pass Firefox executable");const profile=await fs.mkdtemp(path.join(os.tmpdir(),"cm-firefox-quota-"));let child,server,timer;try{
+ await fs.writeFile(path.join(profile,"user.js"),'user_pref("dom.quotaManager.temporaryStorage.fixedLimit", 1024);\nuser_pref("browser.shell.checkDefaultBrowser", false);\nuser_pref("browser.startup.page", 0);\n');
+ let finish,fail;const done=new Promise((resolve,reject)=>{finish=resolve;fail=reject});
+ server=http.createServer(async(req,res)=>{try{const url=new URL(req.url,"http://127.0.0.1");if(req.method==="POST"&&url.pathname==="/result"){let body="";for await(const chunk of req){body+=chunk;if(body.length>2048){res.writeHead(413);res.end();return}}res.writeHead(204);res.end();finish(body);return}if(req.method!=="GET"||!allowed.has(url.pathname)){res.writeHead(404);res.end();return}const data=await fs.readFile(path.join(root,url.pathname.slice(1)));res.writeHead(200,{"Content-Type":url.pathname.endsWith(".js")?"text/javascript":"text/html","Cache-Control":"no-store"});res.end(data)}catch{res.writeHead(500);res.end()}});
+ await new Promise((resolve,reject)=>{server.once("error",reject);server.listen(0,"127.0.0.1",resolve)});
+ child=spawn(exe,["--headless","--no-remote","--profile",profile,"http://127.0.0.1:"+server.address().port+"/tests/firefox-quota.html"],{stdio:"ignore"});child.once("error",fail);child.once("exit",code=>fail(Error("Firefox exited before fixture result: "+code)));timer=setTimeout(()=>fail(Error("Firefox quota fixture timed out")),45000);
+ const text=await done;console.log(text);if(!text.startsWith("PASS ")&&!text.startsWith("INCONCLUSIVE "))throw Error("Firefox quota fixture failed");
+ }finally{clearTimeout(timer);if(child&&child.exitCode===null){child.kill();await new Promise(r=>{const t=setTimeout(r,2000);child.once("exit",()=>{clearTimeout(t);r()})})}server?.closeAllConnections();server?.close();await fs.rm(profile,{recursive:true,force:true,maxRetries:4,retryDelay:100})}}
+main().catch(e=>{console.error(e.message);process.exitCode=1});
