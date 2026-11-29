@@ -179,9 +179,11 @@ jobs:
           trap 'kill "$pid" 2>/dev/null || true' EXIT
           for i in {1..25}; do curl -fsS http://127.0.0.1:8766/index.html >/dev/null && break; sleep 1; done
           chrome="$(command -v google-chrome || command -v chromium || command -v chromium-browser)"
-          for screen in phone-home phone-lock phone-settings phone-wifi phone-control phone-camera tablet-home tablet-settings tablet-windows; do
+          for screen in phone-home phone-lock phone-settings phone-wifi phone-control phone-camera tablet-home tablet-settings tablet-windows phone-files tablet-files phone-calendar tablet-calendar phone-contacts tablet-contacts phone-keypad; do
             profile="$(mktemp -d)"
             url="http://127.0.0.1:8766/tests/visual-fixture.html?screen=$screen"
+            "$chrome" --headless --disable-dev-shm-usage --no-first-run --user-data-dir="$profile" --window-size=1440,1100 --virtual-time-budget=2500 --dump-dom "$url" > "visual-captures/$screen.html"
+            grep -F "READY $screen" "visual-captures/$screen.html"
             "$chrome" --headless --disable-dev-shm-usage --no-first-run --user-data-dir="$profile" --window-size=1440,1100 --virtual-time-budget=2500 --screenshot="visual-captures/$screen.png" "$url"
             rm -rf "$profile"
           done
