@@ -127,6 +127,15 @@ jobs:
           for i in {1..25}; do curl -fsS http://127.0.0.1:8773/tests/quota-browser.html >/dev/null && break; sleep 1; done
           chrome="$(command -v google-chrome || command -v chromium || command -v chromium-browser)"
           node tests/run-browser.cjs "$chrome" http://127.0.0.1:8773/tests/quota-browser.html
+      - name: Bounded Firefox quota probe
+        shell: bash
+        run: |
+          set -euo pipefail
+          if command -v firefox >/dev/null; then
+            node tests/run-firefox-quota.cjs "$(command -v firefox)"
+          else
+            echo "INCONCLUSIVE Firefox unavailable; genuine quota gate remains open"
+          fi
       - name: Heavy application browser acceptance
         shell: bash
         run: |
