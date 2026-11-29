@@ -18,4 +18,11 @@ for(const fields of [
 {folders:[{name:"x",apps:[],extra:{a:{b:{c:{d:{e:1}}}}}}]},{messages:["x".repeat(60001)]}])reject(fields);
 const rawSparse=JSON.stringify({phone:{type:"phone",notes:["Legacy only"]},tablet:{type:"tablet"}});
 ok(S.snapshot(rawSparse,C).phone.notes[0]==="Legacy only");
+const embedded=C.fresh("phone");embedded.notes=["Embedded note"];ok(S.parseDeviceBackup(JSON.stringify(embedded),C,"phone").notes[0]==="Embedded note");
+ok(accept({backup:JSON.stringify(embedded)}).backup.length>0);
+a.throws(()=>accept({backup:"not-json"}));n++;
+reject({backup:JSON.stringify({...embedded,backup:"nested"})});
+reject({backup:JSON.stringify({...embedded,mailItems:[{subject:"Bad",body:0,from:"IT"}]})});
+reject({backup:JSON.stringify(C.fresh("tablet"))});
+a.throws(()=>S.validateRaw(JSON.stringify({schema:99,phone:C.fresh("phone"),tablet:C.fresh("tablet")}),C),/schema/);n++;
 console.log(n+" storage migration schema assertions passed");
